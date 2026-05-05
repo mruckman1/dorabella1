@@ -1,0 +1,3928 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.0//EN"
+"http://www.openmobilealliance.org/tech/DTD/xhtml-mobile10.dtd"> 
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+	<meta http-equiv="Cache-Control" content="no-cache"/>
+	<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+	<meta name="keywords" content="opera composer aria libretto translation" />
+        <meta name="robots" content="all" />
+
+
+
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-5270916-1']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script><meta name="description" content="The libretto of the opera Cos&#236; fan tutte by the composer Wolfgang Amadeus Mozart in Italian.">	<title>Cos&#236; fan tutte - Wolfgang Amadeus Mozart - Libretto in Italian - OperaFolio.com</title></head>
+
+<body>
+
+	<table width="100%">
+<tr>   <td colspan=2 align=center>   <h1>Cos&#236; fan tutte   </td><tr>   <td colspan=2 align=center><h1>Wolfgang Amadeus Mozart   </td></tr><tr><td colspan=2><table><tr>   <td colspan=2 align=center><h2><a name="#Act1">Act 1</a></h2>  </td></tr><tr>   <td colspan=2 align=center><h3>Scene 1  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Bottega di caff&#232;.<br>
+Ferrando, Guglielmo e Don Alfonso</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Overtura</b><br>
+<br>
+<b>N. 1 - Terzetto</b><br>
+<br>
+<u>Ferrando</u><br>
+La mia Dorabella<br>
+Capace non &#232;:<br>
+Fedel quanto bella<br>
+Il cielo la f&#233;.<br>
+<br>
+<u>Guglielmo</u><br>
+La mia Fiordiligi<br>
+Tradirmi non sa:<br>
+Uguale in lei credo<br>
+Costanza e belt&#224;.<br>
+<br>
+<u>Don Alfonso</u><br>
+Ho i crini gi&#224; grigi,<br>
+Ex cathedra parlo;<br>
+Ma tali litigi<br>
+Finiscano qua.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+No, detto ci avete<br>
+Che infide esser ponno;<br>
+Provar ce'l dovete,<br>
+Se avete onest&#224;.<br>
+<br>
+<u>Don Alfonso</u><br>
+Tai prove lasciamo...<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+No, no, le vogliamo:<br>
+O, fuori la spada,<br>
+Rompiam l'amist&#224;.<br>
+<br>
+<i>Metton mano alla spada</i><br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>fra s&#233;</i><br>
+Sul vivo mi tocca<br>
+chi lascia di bocca<br>
+sortire un accento<br>
+che torto le fa.<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>fra s&#233;</i><br>
+O pazzo desire!<br>
+Cercar di scoprire<br>
+Quel mal che, trovato,<br>
+Meschini ci fa.<br>
+<br>
+<b>Recitativo</b><br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Fuor la spada! Scegliete<br>
+Qual di noi pi&#249; vi piace.<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>placido</i><br>
+Io son uomo di pace,<br>
+E duelli non fo,<br>
+se non a mensa.<br>
+<br>
+<u>Ferrando</u><br>
+O battervi,<br>
+O dir subito<br>
+Perch&#233; d'infedelt&#224; le nostre amanti<br>
+Sospettate capaci!<br>
+<br>
+<u>Don Alfonso</u><br>
+Cara semplicit&#224;, quanto mi piaci!<br>
+<br>
+<u>Ferrando</u><br>
+Cessate di scherzar,<br>
+o giuro al cielo!...<br>
+<br>
+<u>Don Alfonso</u><br>
+Ed io, giuro alla terra,<br>
+Non scherzo, amici miei;<br>
+Solo saper vorrei<br>
+Che razza di animali<br>
+Son queste belle,<br>
+Se han come tutti noi carne, ossa e pelle,<br>
+Se mangian come noi, se veston gonne,<br>
+Alfin, se Dee, se donne son...<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Son donne,<br>
+Ma... son tali, son tali...<br>
+<br>
+<u>Don Alfonso</u><br>
+E in donne pretendete<br>
+Di trovar fedelt&#224;?<br>
+Quanto mi piaci mai, semplicit&#224;!<br>
+<br>
+<b>N. 2 - Terzetto</b><br>
+<br>
+<u>Don Alfonso</u><br>
+<i>scherzando</i><br>
+E' la fede delle femmine<br>
+Come l'araba fenice:<br>
+Che vi sia, ciascun lo dice;<br>
+Dove sia, nessun lo sa.<br>
+<br>
+<u>Ferrando</u><br>
+<i>con fuoco</i><br>
+La fenice &#232; Dorabella!<br>
+<br>
+<u>Guglielmo</u><br>
+La fenice &#232; Fiordiligi!<br>
+<br>
+<u>Don Alfonso</u><br>
+Non &#232; questa, non &#232; quella:<br>
+Non fu mai, non vi sar&#224;.<br>
+<br>
+E' la fede delle femmine<br>
+Come l'araba fenice:<br>
+Che vi sia, ciascun lo dice;<br>
+Dove sia, nessun lo sa.<br>
+<br>
+<b>Recitativo</b><br>
+<br>
+<u>Ferrando</u><br>
+Scioccherie di poeti!<br>
+<br>
+<u>Guglielmo</u><br>
+Scempiaggini di vecchi!<br>
+<br>
+<u>Don Alfonso</u><br>
+Orbene; udite,<br>
+Ma senza andare in collera:<br>
+Qual prova avete voi che ognor costanti<br>
+Vi sien le vostre amanti;<br>
+Chi vi fe' sicurt&#224; che invariabili<br>
+Sono i lor cori?<br>
+<br>
+<u>Ferrando</u><br>
+Lunga esperienza...<br>
+<br>
+<u>Guglielmo</u><br>
+Nobil educazion...<br>
+<br>
+<u>Ferrando</u><br>
+Pensar sublime...<br>
+<br>
+<u>Guglielmo</u><br>
+Analogia d'umor...<br>
+<br>
+<u>Ferrando</u><br>
+Disinteresse...<br>
+<br>
+<u>Guglielmo</u><br>
+Immutabil carattere...<br>
+<br>
+<u>Ferrando</u><br>
+Promesse...<br>
+<br>
+<u>Guglielmo</u><br>
+Proteste...<br>
+<br>
+<u>Ferrando</u><br>
+Giuramenti...<br>
+<br>
+<u>Don Alfonso</u><br>
+Pianti, sospir, carezze, svenimenti.<br>
+Lasciatemi un po' ridere...<br>
+<br>
+<u>Ferrando</u><br>
+Cospetto!<br>
+Finite di deriderci!<br>
+<br>
+<u>Don Alfonso</u><br>
+Pian piano:<br>
+E se toccar con mano<br>
+Oggi vi fo che come l'altre sono?<br>
+<br>
+<u>Guglielmo</u><br>
+Non si pu&#242; dar!<br>
+<br>
+<u>Ferrando</u><br>
+Non &#232;!<br>
+<br>
+<u>Don Alfonso</u><br>
+Giochiam?<br>
+<br>
+<u>Ferrando</u><br>
+Giochiamo.<br>
+<br>
+<u>Don Alfonso</u><br>
+Cento zecchini.<br>
+<br>
+<u>Guglielmo</u><br>
+E mille se volete.<br>
+<br>
+<u>Don Alfonso</u><br>
+Parola...<br>
+<br>
+<u>Ferrando</u><br>
+Parolissima.<br>
+<br>
+<u>Don Alfonso</u><br>
+E un cenno, un motto, un gesto<br>
+Giurate di non far di tutto questo<br>
+Alle vostre Penelopi.<br>
+<br>
+<u>Ferrando</u><br>
+Giuriamo.<br>
+<br>
+<u>Don Alfonso</u><br>
+Da soldati d'onore?<br>
+<br>
+<u>Guglielmo</u><br>
+Da soldati d'onore.<br>
+<br>
+<u>Don Alfonso</u><br>
+E tutto quel farete<br>
+Ch'io vi dir&#242; di far?<br>
+<br>
+<u>Ferrando</u><br>
+Tutto!<br>
+<br>
+<u>Guglielmo</u><br>
+Tuttissimo!<br>
+<br>
+<u>Don Alfonso</u><br>
+Bravissimi!<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Bravissimo,<br>
+Signor Don Alfonsetto!<br>
+<br>
+<u>Ferrando</u><br>
+A spese vostre or ci divertiremo.<br>
+<br>
+<u>Guglielmo</u><br>
+<i>a Ferrando</i><br>
+E de' cento zecchini, che faremo?<br>
+<br>
+<b>N. 3 - Terzetto</b><br>
+<br>
+<u>Ferrando</u><br>
+Una bella serenata<br>
+Far io voglio alla mia Dea.<br>
+<br>
+<u>Guglielmo</u><br>
+In onor di Citerea<br>
+Un convito io voglio far.<br>
+<br>
+<u>Don Alfonso</u><br>
+Sar&#242; anch'io de' convitati?<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Ci sarete, s&#236; signor.<br>
+<br>
+<u>Ferrando, Guglielmo e Don Alfonso</u><br>
+E che brindisi replicati<br>
+Far vogliamo al Dio d'amor!<br>
+<br>
+<i>partono</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 2  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Giardino sulla spiaggia del mare.<br>
+Fiordiligi e Dorabella guardano un ritratto che lor pende dal fianco</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>N. 4 - Duetto</b><br>
+<br>
+<u>Fiordiligi</u><br>
+Ah, guarda, sorella,<br>
+Se bocca pi&#249; bella,<br>
+Se petto pi&#249; nobile<br>
+Si pu&#242; ritrovar.<br>
+<br>
+<u>Dorabella</u><br>
+Osserva tu un poco,<br>
+Che fuoco ha ne' sguardi!<br>
+Se fiamma, se dardi<br>
+Non sembran scoccar.<br>
+<br>
+<u>Fiordiligi</u><br>
+Si vede un sembiante<br>
+Guerriero ed amante.<br>
+<br>
+<u>Dorabella</u><br>
+Si vede una faccia<br>
+Che alletta e minaccia.<br>
+<br>
+<u>Fiordiligi</u><br>
+Io sono felice.<br>
+<br>
+<u>Dorabella</u><br>
+Felice son io.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Se questo mio core<br>
+Mai cangia desio,<br>
+Amore mi faccia<br>
+Vivendo penar.<br>
+<br>
+<b>Recitativo</b><br>
+<br>
+<u>Fiordiligi</u><br>
+Mi par che stamattina volentieri<br>
+Farei la pazzarella: ho un certo foco,<br>
+Un certo pizzicor entro le vene...<br>
+Quando Guglielmo viene... se sapessi<br>
+Che burla gli vo' far!<br>
+<br>
+<u>Dorabella</u><br>
+Per dirti il vero,<br>
+Qualche cosa di nuovo<br>
+Anch'io nell'alma provo: io giurerei<br>
+Che lontane non siam dagli imenei.<br>
+<br>
+<u>Fiordiligi</u><br>
+Dammi la mano: io voglio astrologarti.<br>
+Uh, che bell'Emme! E questo<br>
+&#200; un Pi! Va bene: matrimonio presto.<br>
+<br>
+<u>Dorabella</u><br>
+Aff&#233; che ci avrei gusto!<br>
+<br>
+<u>Fiordiligi</u><br>
+Ed io non ci avrei rabbia.<br>
+<br>
+<u>Dorabella</u><br>
+Ma che diavol vuol dir che i nostri sposi<br>
+Ritardano a venir?<br>
+Son gi&#224; le sei.<br>
+<br>
+<u>Fiordiligi</u><br>
+Eccoli   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 3  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Le suddette e Don Alfonso.</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><u>Fiordiligi</u><br>
+Non son essi: &#232; Don Alfonso,<br>
+L'amico lor.<br>
+<br>
+<u>Dorabella</u><br>
+Ben venga<br>
+Il signor Don Alfonso!<br>
+<br>
+<u>Don Alfonso</u><br>
+Riverisco.<br>
+<br>
+<u>Fiordiligi</u><br>
+Cos'&#232;? Perch&#233; qui solo? Voi piangete?<br>
+Parlate, per piet&#224;: che cosa &#232; nato?<br>
+L'amante...<br>
+<br>
+<u>Dorabella</u><br>
+L'idol mio...<br>
+<br>
+<u>Don Alfonso</u><br>
+Barbaro fato!<br>
+<br>
+<b>N. 5 - Aria</b><br>
+<br>
+<u>Don Alfonso</u><br>
+Vorrei dir, e cor non ho,<br>
+Balbettando il labbro va.<br>
+Fuor la voce uscir non pu&#242;,<br>
+Ma mi resta mezza qua.<br>
+<br>
+Che farete? Che far&#242;?<br>
+Oh, che gran fatalit&#224;!<br>
+Dar di peggio non si pu&#242;,<br>
+Ho di voi, di lor piet&#224;.<br>
+<br>
+<b>Recitativo</b><br>
+<br>
+<u>Fiordiligi</u><br>
+Stelle! Per carit&#224;, signor Alfonso,<br>
+Non ci fate morir.<br>
+<br>
+<u>Don Alfonso</u><br>
+Convien armarvi,<br>
+Figlie mie, di costanza.<br>
+<br>
+<u>Dorabella</u><br>
+Oh Dei! Qual male<br>
+&#200; addivenuto mai, qual caso rio?<br>
+Forse &#232; morto il mio bene?<br>
+<br>
+<u>Fiordiligi</u><br>
+E morto il mio?<br>
+<br>
+<u>Don Alfonso</u><br>
+Morti... non son, ma poco men che morti.<br>
+<br>
+<u>Dorabella</u><br>
+Feriti?<br>
+<br>
+<u>Don Alfonso</u><br>
+No.<br>
+<br>
+<u>Fiordiligi</u><br>
+Ammalati?<br>
+<br>
+<u>Don Alfonso</u><br>
+Neppur.<br>
+<br>
+<u>Fiordiligi</u><br>
+Che cosa, dunque?<br>
+<br>
+<u>Don Alfonso</u><br>
+Al marzial campo<br>
+Ordin regio li chiama.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Ohim&#232;, che sento!<br>
+<br>
+<u>Fiordiligi</u><br>
+E partiran?<br>
+<br>
+<u>Don Alfonso</u><br>
+Sul fatto.<br>
+<br>
+<u>Dorabella</u><br>
+E non v'&#232; modo d'impedirlo?<br>
+<br>
+<u>Don Alfonso</u><br>
+Non v'&#232;.<br>
+<br>
+<u>Fiordiligi</u><br>
+N&#233; un solo addio?...<br>
+<br>
+<u>Don Alfonso</u><br>
+Gl'infelici non hanno<br>
+Coraggio di vedervi.<br>
+Ma se voi lo bramate,<br>
+Son pronti...<br>
+<br>
+<u>Dorabella</u><br>
+Dove son?<br>
+<br>
+<u>Don Alfonso</u><br>
+Amici, entrate.   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 4  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi, Dorabella, Don Alfonso. Ferrando e Guglielmo in abito da viaggio.</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>N. 6 - Quintetto</b><br>
+<br>
+<u>Guglielmo</u><br>
+Sento, oddio, che questo piede<br>
+&#200; restio nel girle avante.<br>
+<br>
+<u>Ferrando</u><br>
+Il mio labbro palpitante<br>
+Non pu&#242; detto pronunziar.<br>
+<br>
+<u>Don Alfonso</u><br>
+Nei momenti pi&#249; terribili<br>
+Sua virt&#249; l'eroe palesa.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Or che abbiam la nuova intesa,<br>
+A voi resta a fare il meno;<br>
+Fate core: a entrambe in seno<br>
+Immergeteci l'acciar.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Idol mio, la sorte incolpa<br>
+Se ti deggio abbandonar.<br>
+<br>
+<u>Dorabella</u><br>
+<i>a Ferrando</i><br>
+Ah, no, no, non partirai!<br>
+<br>
+<u>Fiordiligi</u><br>
+<i>a Guglielmo</i><br>
+No, crudel, non te n'andrai!<br>
+<br>
+<u>Dorabella</u><br>
+Voglio pria cavarmi il core!<br>
+<br>
+<u>Fiordiligi</u><br>
+Pria ti vo' morire ai piedi!<br>
+<br>
+<u>Ferrando</u><br>
+<i>sottovoce a Don Alfonso</i><br>
+Cosa dici?<br>
+<br>
+<u>Guglielmo</u><br>
+<i>sottovoce a Don Alfonso</i><br>
+Te n'avvedi?<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>sottovoce ai due amanti</i><br>
+Saldo, amico:<br>
+Finem lauda.<br>
+<br>
+<u>Tutti</u><br>
+Il destin cos&#236; defrauda<br>
+Le speranze de' mortali.<br>
+Ah, chi mai fra tanti mali,<br>
+Chi mai pu&#242; la vita amar?<br>
+<br>
+<b>Recitativo</b><br>
+<br>
+<u>Guglielmo</u><br>
+Non piangere, idol mio!<br>
+<br>
+<u>Ferrando</u><br>
+Non disperarti,<br>
+Adorata mia sposa!<br>
+<br>
+<u>Don Alfonso</u><br>
+Lasciate lor tal sfogo.<br>
+&#200; troppo giusta<br>
+La cagion di quel pianto.<br>
+<br>
+<i>si abbracciano teneramente</i><br>
+<br>
+<u>Fiordiligi</u><br>
+Chi sa s'io pi&#249; ti veggio!<br>
+<br>
+<u>Dorabella</u><br>
+Chi sa se pi&#249; ritorni!<br>
+<br>
+<u>Fiordiligi</u><br>
+Lasciami questo ferro: ei mi dia morte,<br>
+Se mai barbara sorte<br>
+In quel seno a me caro...<br>
+<br>
+<u>Dorabella</u><br>
+Morrei di duol;<br>
+D'uopo non ho d'acciaro.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Non farmi, anima mia,<br>
+Quest'infausti presagi!<br>
+Proteggeran gli Dei<br>
+La pace del tuo cor ne' giorni miei.<br>
+<br>
+<b>N. 7 - Duettino</b><br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Al fato dan legge<br>
+Quegli occhi vezzosi:<br>
+Amor li protegge,<br>
+N&#233; i loro riposi<br>
+Le barbare stelle<br>
+Ardiscon turbar.<br>
+<br>
+Il ciglio sereno,<br>
+Mio bene, a me gira:<br>
+Felice al tuo seno<br>
+Io spero tornar.<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>fra s&#233;</i><br>
+La commedia &#232; graziosa, e tutti due<br>
+Fan ben la loro parte.<br>
+<br>
+<i>Si sente un tamburo in distanza</i><br>
+<br>
+<u>Ferrando</u><br>
+Oh cielo! Questo<br>
+&#200; il tamburo funesto<br>
+Che a divider mi vien dal mio tesoro.<br>
+<br>
+<u>Don Alfonso</u><br>
+Ecco, amici, la barca.<br>
+<br>
+<u>Fiordiligi</u><br>
+Io manco.<br>
+<br>
+<u>Dorabella</u><br>
+Io moro.   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 5  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi, Dorabella, Don Alfonso, Ferrando, Guglielmo, soldati e popolani.<br>
+Marcia militare in qualche distanza. Arriva una barca alla sponda; poi entra nella scena una truppa di soldati, accompagnata da uomini e donne</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>N. 8 - Coro</b><br>
+<br>
+<u>Soldati e Popolani</u><br>
+Bella vita militar!<br>
+Ogni d&#236; si cangia loco;<br>
+Oggi molto, doman poco,<br>
+Ora in terra ed or sul mar.<br>
+<br>
+Il fragor di trombe e pifferi,<br>
+Lo sparar di schioppi e bombe,<br>
+Forza accresce al braccio e all'anima<br>
+Vaga sol di trionfar.<br>
+Bella vita militar!<br>
+<br>
+<b>Recitativo</b><br>
+<br>
+<u>Don Alfonso</u><br>
+Non v'&#232; pi&#249; tempo, amici:<br>
+Andar conviene<br>
+Ove il destino, anzi il dover, v'invita.<br>
+<br>
+<u>Fiordiligi</u><br>
+Mio cor...<br>
+<br>
+<u>Dorabella</u><br>
+Idolo mio...<br>
+<br>
+<u>Ferrando</u><br>
+Mio ben...<br>
+<br>
+<u>Guglielmo</u><br>
+Mia vita...<br>
+<br>
+<u>Fiordiligi</u><br>
+Ah, per un sol momento...<br>
+<br>
+<u>Don Alfonso</u><br>
+Del vostro reggimento<br>
+Gi&#224; &#232; partita la barca;<br>
+Raggiungerla convien coi pochi amici<br>
+Che su legno pi&#249; lieve<br>
+Attendendo vi stanno.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Abbracciami, idol mio.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Muoio d'affanno.<br>
+<br>
+<b>N. 9 - Quintetto</b><br>
+<br>
+<u>Fiordiligi</u><br>
+<i>piangendo</i><br>
+Di scrivermi ogni giorno<br>
+Giurami, vita mia!<br>
+<br>
+<u>Dorabella</u><br>
+<i>piangendo</i><br>
+Due volte ancora<br>
+Tu scrivimi, se puoi.<br>
+<br>
+<u>Ferrando</u><br>
+Sii certa, o cara.<br>
+<br>
+<u>Guglielmo</u><br>
+Non dubitar, mio bene.<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>fra s&#233;</i><br>
+Io crepo, se non rido!<br>
+<br>
+<u>Fiordiligi</u><br>
+Sii costante a me sol...<br>
+<br>
+<u>Dorabella</u><br>
+Serbati fido.<br>
+<br>
+<u>Ferrando</u><br>
+Addio.<br>
+<br>
+<u>Guglielmo</u><br>
+Addio.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Addio.<br>
+<br>
+<u>Fiordiligi, Dorabella, Ferrando e Guglielmo</u><br>
+Mi si divide il cor, bell'idol mio!<br>
+Addio! Addio! Addio!<br>
+<br>
+<u>Soldati e Popolani</u><br>
+Bella vita militar!<br>
+<i>Ecc.</i><br>
+<br>
+<i>mentre si ripete il coro, Ferrando e Guglielmo entrano nella barca che poi s'allontana tra suon di tamburi ecc. I soldati partono seguiti dagli uomini e dalle donne. Le amanti restano immobili sulla sponda del mare</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 6  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi, Dorabella e Don Alfonso.</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Dorabella</u><br>
+<i>in atto di chi rinviene da un letargo</i><br>
+Dove son?<br>
+<br>
+<u>Don Alfonso</u><br>
+Son partiti.<br>
+<br>
+<u>Fiordiligi</u><br>
+Oh dipartenza<br>
+Crudelissima, amara!<br>
+<br>
+<u>Don Alfonso</u><br>
+Fate core,<br>
+Carissime figliuole.<br>
+<i>Facendo moto col fazzoletto</i><br>
+Guardate: da lontano<br>
+Vi fan cenno con mano i cari sposi.<br>
+<br>
+<u>Fiordiligi</u><br>
+<i>salutando</i><br>
+Buon viaggio, mia vita!<br>
+<br>
+<u>Dorabella</u><br>
+<i>salutando</i><br>
+Buon viaggio!<br>
+<br>
+<u>Fiordiligi</u><br>
+Oh Dei! Come veloce<br>
+Se ne va quella barca! Gi&#224; sparisce,<br>
+Gi&#224; non si vede pi&#249;. Deh, faccia il cielo<br>
+Ch'abbia prospero corso.<br>
+<br>
+<u>Dorabella</u><br>
+Faccia che al campo giunga<br>
+Con fortunati auspici.<br>
+<br>
+<u>Don Alfonso</u><br>
+E a voi salvi gli amanti,<br>
+A me gli amici.<br>
+<br>
+<b>N. 10 - Terzettino</b><br>
+<br>
+<u>Fiordiligi, Dorabella e Don Alfonso</u><br>
+Soave sia il vento,<br>
+Tranquilla sia l'onda,<br>
+Ed ogni elemento<br>
+Benigno risponda<br>
+Ai nostri/vostri desir.<br>
+<br>
+<i>partono le due donne</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 7  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Don Alfonso solo</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Don Alfonso</u><br>
+Non son cattivo comico! va bene...<br>
+Al concertato loco i due campioni<br>
+Di Ciprigna e di Marte<br>
+Mi staranno attendendo: or senza indugio<br>
+Raggiungerli conviene.<br>
+Quante smorfie, quante buffonerie!<br>
+Tanto meglio per me...<br>
+Cadran pi&#249; facilmente:<br>
+Questa razza di gente &#232; la pi&#249; presta<br>
+A cangiarsi d'umore. Oh, poverini!<br>
+Per femmina giocar cento zecchini?<br>
+<br>
+Nel mare solca e nell'arena semina<br>
+E il vago vento spera in rete accogliere<br>
+Chi fonda sue speranze in cor di femmina.   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 8  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Camera gentile con diverse sedie, un tavolino, ecc.; tre porte: due laterali, una di mezzo.<br>
+Despina sola</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Despina</u><br>
+<i>frullando il cioccolatte</i><br>
+Che vita maledetta<br>
+&#200; il far la cameriera!<br>
+Dal mattino alla sera<br>
+Si fa, si suda, si lavora, e poi<br>
+Di tanto che si fa nulla &#232; per noi.<br>
+&#200; mezza ora che sbatto;<br>
+Il cioccolatte &#232; fatto, ed a me tocca<br>
+Restar ad odorarlo a secca bocca?<br>
+Non &#232; forse la mia come la vostra,<br>
+O garbate signore,<br>
+Che a voi d&#232;ssi l'essenza,<br>
+E a me l'odore?<br>
+Per Bacco, vo' assaggiarlo: cospettaccio!<br>
+<br>
+Com' &#232; buono!<br>
+<i>Si forbe la bocca</i><br>
+Vien gente.<br>
+Oh ciel, son le padrone!   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 9  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Despina. Fiordiligi e Dorabella ch'entrano disperatamente.</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Despina</u><br>
+<i>presentando il cioccolatte sopra una guantiera</i><br>
+Madame, ecco la vostra colazione.<br>
+<i>Dorabella gitta tutto a terra</i><br>
+Diamine, cosa fate?<br>
+<br>
+<u>Fiordiligi</u><br>
+Ah!<br>
+<br>
+<u>Dorabella</u><br>
+Ah! ah!<br>
+<br>
+<i>Si cavano entrambe tutti gli ornamenti donneschi ecc.</i><br>
+<br>
+<u>Despina</u><br>
+Che cosa &#232; nato?<br>
+<br>
+<u>Fiordiligi</u><br>
+Ov'&#232; un acciaro?<br>
+<br>
+<u>Dorabella</u><br>
+Un veleno dov'&#232;?<br>
+<br>
+<u>Despina</u><br>
+Padrone, dico!...<br>
+<br>
+<u>Dorabella</u><br>
+Ah, scostati! Paventa il tristo effetto<br>
+D'un disperato affetto:<br>
+Chiudi quelle finestre... Odio la luce,<br>
+Odio l'aria che spiro... odio me stessa,<br>
+Chi schernisce il mio duol, chi mi consola.<br>
+Deh, fuggi per piet&#224;, lasciami sola!<br>
+<br>
+<b>N. 11 - Aria</b><br>
+<br>
+<u>Dorabella</u><br>
+Smanie implacabili<br>
+Che m'agitate,<br>
+Entro quest'anima<br>
+Pi&#249; non cessate<br>
+Fin che l'angoscia<br>
+Mi fa morir.<br>
+<br>
+Esempio misero<br>
+D'amor funesto<br>
+Dar&#242; all'Eumenidi,<br>
+Se viva resto,<br>
+Col suono orribile<br>
+De' miei sospir.<br>
+<br>
+<b>Recitativo</b><br>
+<br>
+<u>Despina</u><br>
+Signora Dorabella,<br>
+Signora Fiordiligi,<br>
+Ditemi: che cos'&#232; stato?<br>
+<br>
+<u>Dorabella</u><br>
+Oh, terribil disgrazia!<br>
+<br>
+<u>Despina</u><br>
+Sbrigatevi in buon'ora.<br>
+<br>
+<u>Fiordiligi</u><br>
+Da Napoli partiti<br>
+Sono gli amanti nostri.<br>
+<br>
+<u>Despina</u><br>
+<i>ridendo</i><br>
+Non c'&#232; altro?<br>
+Ritorneran.<br>
+<br>
+<u>Dorabella</u><br>
+Chi sa!<br>
+<br>
+<u>Despina</u><br>
+<i>come sopra</i><br>
+Come, chi sa?<br>
+Dove son iti?<br>
+<br>
+<u>Dorabella</u><br>
+Al campo di battaglia.<br>
+<br>
+<u>Despina</u><br>
+Tanto meglio per loro:<br>
+Li vedrete tornar carchi d'alloro.<br>
+<br>
+<u>Fiordiligi</u><br>
+Ma ponno anche perir.<br>
+<br>
+<u>Despina</u><br>
+Allora, poi,<br>
+Tanto meglio per voi.<br>
+<br>
+<u>Fiordiligi</u><br>
+<i>sorge arrabbiata</i><br>
+Sciocca, che dici?<br>
+<br>
+<u>Despina</u><br>
+La pura verit&#224;: due ne perdete,<br>
+Vi restan tutti gli altri.<br>
+<br>
+<u>Fiordiligi</u><br>
+Ah, perdendo Guglielmo<br>
+Mi pare ch'io morrei!<br>
+<br>
+<u>Dorabella</u><br>
+Ah, Ferrando perdendo<br>
+Mi par che viva a seppellirmi andrei!<br>
+<br>
+<u>Despina</u><br>
+Brave, vi par, ma non &#232; ver: ancora<br>
+Non vi fu donna che d'amor sia morta.<br>
+Per un uomo morir!... Altri ve n' hanno<br>
+Che compensano il danno.<br>
+<br>
+<u>Dorabella</u><br>
+E credi che potria<br>
+Altr'uom amar chi s'ebbe per amante<br>
+Un Guglielmo, un Ferrando?<br>
+<br>
+<u>Despina</u><br>
+Han gli altri ancora<br>
+Tutto quello ch'hanno essi.<br>
+Un uom adesso amate,<br>
+Un altro n'amerete:<br>
+Uno val l'altro,<br>
+Perch&#233; nessun val nulla.<br>
+Ma non parliam di ci&#242;;<br>
+Sono ancor vivi<br>
+E vivi torneran;<br>
+Ma son lontani,<br>
+E piuttosto che in vani<br>
+Pianti perdere il tempo,<br>
+Pensate a divertirvi.<br>
+<br>
+<u>Fiordiligi</u><br>
+<i>con trasporto di collera</i><br>
+Divertirci?<br>
+<br>
+<u>Despina</u><br>
+Sicuro! E, quel ch'&#232; meglio,<br>
+Far all'amor come assassine, e come<br>
+Faranno al campo i vostri cari amanti.<br>
+<br>
+<u>Dorabella</u><br>
+Non offender cos&#236; quell'alme belle,<br>
+Di fedelt&#224;, d'intatto amore esempi.<br>
+<br>
+<u>Despina</u><br>
+Via, via! Passaro i tempi<br>
+Da spacciar queste favole ai bambini.<br>
+<br>
+<b>N. 12 - Aria</b><br>
+<br>
+<u>Despina</u><br>
+In uomini, in soldati<br>
+Sperare fedelt&#224;?<br>
+<i>ridendo</i><br>
+Non vi fate sentir, per carit&#224;!<br>
+<br>
+Di pasta simile<br>
+Son tutti quanti:<br>
+Le fronde mobili,<br>
+L'aure incostanti<br>
+Han pi&#249; degli uomini<br>
+Stabilit&#224;.<br>
+<br>
+Mentite lagrime,<br>
+Fallaci sguardi,<br>
+Voci ingannevoli,<br>
+Vezzi bugiardi,<br>
+Son le primarie<br>
+Lor qualit&#224;.<br>
+<br>
+In noi non amano<br>
+Che il lor diletto;<br>
+Poi ci dispregiano,<br>
+Neganci affetto,<br>
+N&#233; val da' barbari<br>
+Chieder piet&#224;.<br>
+<br>
+Paghiam, o femmine,<br>
+D'ugual moneta<br>
+Questa malefica<br>
+Razza indiscreta;<br>
+Amiam per comodo,<br>
+Per vanit&#224;!<br>
+La ra la, la ra la, la ra la, la.<br>
+<br>
+<i>partono</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 10  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Don Alfonso solo; poi Despina</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Don Alfonso</u><br>
+Che silenzio! Che aspetto di tristezza<br>
+Spirano queste stanze. Poverette!<br>
+Non han gi&#224; tutto il torto:<br>
+Bisogna consolarle; infin che vanno<br>
+I due creduli sposi,<br>
+Com'io loro commisi,<br>
+A mascherarsi,<br>
+Pensiam cosa pu&#242; farsi...<br>
+Temo un po' per Despina: quella furba<br>
+Potrebbe riconoscerli; potrebbe<br>
+Rovesciarmi le macchine. Vedremo...<br>
+Se mai far&#224; bisogno,<br>
+Un regaletto a tempo: un zecchinetto<br>
+Per una cameriera &#232; un gran scongiuro.<br>
+Ma, per esser sicuro, si potria<br>
+Metterla in parte a parte del segreto...<br>
+Eccellente &#232; il progetto...<br>
+La sua camera &#232; questa.<br>
+<i>batte</i><br>
+Despinetta!<br>
+<br>
+<u>Despina</u><br>
+Chi batte?<br>
+<br>
+<u>Don Alfonso</u><br>
+Oh!<br>
+<br>
+<u>Despina</u><br>
+Ih!<br>
+<i>Esce dalla sua stanza</i><br>
+<br>
+<u>Don Alfonso</u><br>
+Despina mia, di te<br>
+Bisogno avrei.<br>
+<br>
+<u>Despina</u><br>
+Ed io niente di lei.<br>
+<br>
+<u>Don Alfonso</u><br>
+Ti vo' fare del ben.<br>
+<br>
+<u>Despina</u><br>
+A una fanciulla<br>
+Un vecchio come lei non pu&#242; far nulla.<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>mostrandole una moneta d 'oro</i><br>
+Parla piano, ed osserva.<br>
+<br>
+<u>Despina</u><br>
+Me la dona?<br>
+<br>
+<u>Don Alfonso</u><br>
+S&#236;, se meco sei buona.<br>
+<br>
+<u>Despina</u><br>
+E che vorebbe?<br>
+&#200; l'oro il mio giulebbe.<br>
+<br>
+<u>Don Alfonso</u><br>
+Ed oro avrai;<br>
+Ma ci vuol fedelt&#224;.<br>
+<br>
+<u>Despina</u><br>
+Non c'&#232; altro? Son qua.<br>
+<br>
+<u>Don Alfonso</u><br>
+Prendi ed ascolta.<br>
+Sai che le tue padrone<br>
+Han perduti gli amanti.<br>
+<br>
+<u>Despina</u><br>
+Lo so.<br>
+<br>
+<u>Don Alfonso</u><br>
+Tutti i lor pianti,<br>
+Tutti i deliri loro anco tu sai.<br>
+<br>
+<u>Despina</u><br>
+So tutto.<br>
+<br>
+<u>Don Alfonso</u><br>
+Or ben, se mai<br>
+Per consolarle un poco<br>
+E trar, come diciam,<br>
+Chiodo per chiodo,<br>
+Tu ritrovassi il modo<br>
+Da metter in lor grazia<br>
+Due soggetti di garbo<br>
+Che vorrieno provar...<br>
+Gi&#224; mi capisci...<br>
+C'&#232; una mancia per te di venti scudi,<br>
+Se li fai riuscir.<br>
+<br>
+<u>Despina</u><br>
+Non mi dispiace<br>
+Questa proposizione.<br>
+Ma con quelle buffone... basta, udite:<br>
+Son giovani? Son belli? E, sopra tutto,<br>
+Hanno una buona borsa<br>
+I vostri concorrenti?<br>
+<br>
+<u>Don Alfonso</u><br>
+Han tutto quello<br>
+Che piacer pu&#242; alle donne di giudizio.<br>
+Li vuoi veder?<br>
+<br>
+<u>Despina</u><br>
+E dove son?<br>
+<br>
+<u>Don Alfonso</u><br>
+Son l&#236;.<br>
+Li posso far entrar?<br>
+<br>
+<u>Despina</u><br>
+Direi di s&#236;.<br>
+<br>
+<i>Don Alfonso fa entrar gli amanti, che son travestiti</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 11  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Don Alfonso, Despina, Ferrando e Guglielmo; poi Fiordiligi e Dorabella</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>N. 13 - Sestetto</b><br>
+<br>
+<u>Don Alfonso</u><br>
+Alla bella Despinetta<br>
+Vi presento, amici miei;<br>
+Non dipende che da lei<br>
+Consolar il vostro cor.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Per la man, che lieto io bacio,<br>
+Per quei rai di grazia pieni,<br>
+Fa' che volga a me sereni<br>
+I begli occhi il mio tesor.<br>
+<br>
+<u>Despina</u><br>
+<i>fra s&#233;, ridendo</i><br>
+Che sembianze! Che vestiti!<br>
+Che figure! Che mustacchi!<br>
+Io non so se son Valacchi<br>
+O se Turchi son costor.<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>sottovoce a Despina</i><br>
+Che ti par di quell'aspetto?<br>
+<br>
+<u>Despina</u><br>
+<i>sottovoce a Don Alfonso</i><br>
+Per parlarvi schietto schietto,<br>
+Hanno un muso fuor dell'uso,<br>
+Vero antidoto d'amor.<br>
+<br>
+<u>Ferrando, Guglielmo e Don Alfonso</u><br>
+<i>fra s&#233;</i><br>
+Or la cosa &#232; appien decisa;<br>
+Se costei non li/ci ravvisa<br>
+Non c'&#232; pi&#249; nessun timor.<br>
+<br>
+<u>Despina</u><br>
+<i>fra s&#233;, ridendo</i><br>
+Che figure! Che mustacchi!<br>
+Io non so se son Valacchi<br>
+O se Turchi son costor.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+<i>di dentro</i><br>
+Eh, Despina! Ol&#224;, Despina!<br>
+<br>
+<u>Despina</u><br>
+Le padrone!<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>a Despina</i><br>
+Ecco l'istante!<br>
+Fa' con arte; io qui m'ascondo.<br>
+<i>Si ritira</i><br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+<i>entrando</i><br>
+Ragazzaccia tracotante,<br>
+Che fai l&#236; con simil gente?<br>
+Falli uscire immantinente,<br>
+O ti fo pentir con lor.<br>
+<br>
+<u>Despina, Ferrando e Guglielmo</u><br>
+<i>Tutti e tre s'inginocchiano</i><br>
+Ah, madame, perdonate!<br>
+Al bel pi&#232; languir mirate<br>
+Due meschin, di vostro merto<br>
+Spasimanti adorator.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Giusti Numi! Cosa sento?<br>
+Dell'enorme tradimento<br>
+Chi fu mai l'indegno autor?<br>
+<br>
+<u>Despina, Ferrando e Guglielmo</u><br>
+Deh, calmante quello sdegno!<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Ah, che pi&#249; non ho ritegno!<br>
+Tutta piena ho l'alma<br>
+In petto di dispetto<br>
+E di furor!<br>
+<br>
+<u>Despina e Don Alfonso</u><br>
+<i>fra s&#233;, Don Alfonso dalla porta</i><br>
+Mi d&#224; un poco di sospetto<br>
+Quella rabbia e quel furor!<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>fra s&#233;</i><br>
+Qual diletto &#232; a questo petto<br>
+Quella rabbia e quel furor!<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+<i>fra s&#233;</i><br>
+Ah, perdon, mio bel diletto!<br>
+Innocente &#232; questo cor.<br>
+<br>
+<b>Recitativo</b><br>
+<br>
+<u>Don Alfonso</u><br>
+<i>dalla porta</i><br>
+Che sussurro! che strepito!<br>
+Che scompiglio &#232; mai questo! Siete pazze,<br>
+Care le mie ragazze?<br>
+Volete sollevar il vicinato?<br>
+Cos'avete? Ch'&#232; nato?<br>
+<br>
+<u>Dorabella</u><br>
+<i>con furore</i><br>
+Oh, ciel! Mirate:<br>
+Uomini in casa nostra?<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>senza guardarli</i><br>
+Che male c'&#232;?<br>
+<br>
+<u>Fiordiligi</u><br>
+<i>con fuoco</i><br>
+Che male? In questo giorno!...<br>
+Dopo il caso funesto!...<br>
+<br>
+<u>Don Alfonso</u><br>
+Stelle! Sogno o son desto? Amici miei,<br>
+Miei dolcissimi amici!<br>
+Voi qui? Come? perch&#233;?<br>
+Quando? in qual modo?<br>
+Numi! Quanto ne godo!<br>
+<i>sottovoce</i><br>
+Secondatemi.<br>
+<br>
+<u>Ferrando</u><br>
+Amico Don Alfonso!<br>
+<br>
+<u>Guglielmo</u><br>
+Amico caro!<br>
+<br>
+<i>Si abbracciano con trasporto</i><br>
+<br>
+<u>Don Alfonso</u><br>
+Oh la bella improvvisata!<br>
+<br>
+<u>Despina</u><br>
+<i>a Don Alfonso</i><br>
+Li conoscete voi?<br>
+<br>
+<u>Don Alfonso</u><br>
+Se li conosco! Questi<br>
+Sono i pi&#249; dolci amici<br>
+Ch'io mai abbia in questo mondo,<br>
+E i vostri ancor saranno.<br>
+<br>
+<u>Fiordiligi</u><br>
+E in casa mia che fanno?<br>
+<br>
+<u>Guglielmo</u><br>
+Ai vostri piedi<br>
+Due rei, due delinquenti, ecco madame!<br>
+Amor...<br>
+<br>
+<u>Dorabella</u><br>
+Numi, che sento!<br>
+<br>
+<u>Ferrando</u><br>
+Amor, il Nume...<br>
+S&#236; possente per voi qui ci conduce...<br>
+<br>
+<i>le donne si ritirano, essi le inseguono</i><br>
+<br>
+<u>Guglielmo</u><br>
+...Vista appena la luce<br>
+Di vostre fulgidissime pupille...<br>
+<br>
+<u>Ferrando</u><br>
+...Che alle vive faville...<br>
+<br>
+<u>Guglielmo</u><br>
+...Farfallette amorose e agonizzanti...<br>
+<br>
+<u>Ferrando</u><br>
+...Vi voliamo davanti...<br>
+<br>
+<u>Guglielmo</u><br>
+...Ed ai lati, ed a retro...<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+... per implorar pietade in flebil metro.<br>
+<br>
+<u>Fiordiligi</u><br>
+Stelle! Che ardir!<br>
+<br>
+<u>Dorabella</u><br>
+Sorella, che facciamo?<br>
+<br>
+<u>Fiordiligi</u><br>
+Temerari, sortite<br>
+<i>Despina esce impaurita</i><br>
+Fuori di questo loco, e non profani<br>
+L'alito infausto degli infami detti<br>
+Nostro cor, nostro orecchio e nostri affetti!<br>
+Invan per voi, per gli altri invan si cerca<br>
+Le nostr'alme sedur: I'intatta fede<br>
+Che per noi gi&#224; si diede ai cari amanti,<br>
+Saprem loro serbar infino a morte,<br>
+A dispetto del mondo e della sorte.<br>
+<br>
+<b>N. 14 - Aria</b><br>
+<br>
+<u>Fiordiligi</u><br>
+Come scoglio immoto resta<br>
+Contro i venti e la tempesta,<br>
+Cos&#236; ognor quest'alma &#232; forte<br>
+Nella fede e nell'amor.<br>
+<br>
+Con noi nacque quella face<br>
+Che ci piace, e ci consola,<br>
+E potr&#224; la morte sola<br>
+Far che cangi affetto il cor.<br>
+<br>
+Rispettate, anime ingrate,<br>
+Quest'esempio di costanza;<br>
+E una barbara speranza<br>
+Non vi renda audaci ancor!<br>
+<br>
+<i>Van per partire. Ferrando la richiama, Guglielmo richiama l'altra</i><br>
+<br>
+<b>Recitativo</b><br>
+<br>
+<u>Ferrando</u><br>
+<i>a Fiordiligi</i><br>
+Ah, non partite!<br>
+<br>
+<u>Guglielmo</u><br>
+<i>a Dorabella</i><br>
+Ah, barbare, restate!<br>
+<i>a Don Alfonso</i><br>
+Che vi pare?<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>sottovoce a Guglielmo</i><br>
+Aspettate.<br>
+<i>alle due amanti</i><br>
+Per carit&#224;, ragazze,<br>
+Non mi fate pi&#249; far trista figura.<br>
+<br>
+<u>Dorabella</u><br>
+<i>con fuoco</i><br>
+E che pretendereste?<br>
+<br>
+<u>Don Alfonso</u><br>
+Eh, nulla... ma mi pare...<br>
+Che un pochin di dolcezza...<br>
+Alfin son galantuomini,<br>
+E sono amici miei.<br>
+<br>
+<u>Fiordiligi</u><br>
+Come! E udire dovrei...<br>
+<br>
+<u>Guglielmo</u><br>
+Le nostre pene,<br>
+E sentirne piet&#224;!<br>
+La celeste belt&#224; degli occhi vostri<br>
+La piaga apr&#236; nei nostri,<br>
+Cui rimediar pu&#242; solo<br>
+Il balsamo d'amore.<br>
+Un solo istante il core aprite, o belle,<br>
+A sue dolci facelle, o a voi davanti<br>
+Spirar vedrete i pi&#249; fedeli amanti.<br>
+<br>
+<b>N. 15 - Aria</b><br>
+<br>
+<u>Guglielmo</u><br>
+Non siate ritrosi,<br>
+Occhietti vezzosi;<br>
+Due lampi amorosi<br>
+Vibrate un po' qua.<br>
+<br>
+Felici rendeteci,<br>
+Amate con noi;<br>
+E noi felicissime<br>
+Faremo anche voi.<br>
+<br>
+Guardate, Toccate,<br>
+Il tutto osservate:<br>
+Siam forti e ben fatti,<br>
+E come ognun vede,<br>
+Sia merto, sia caso,<br>
+Abbiamo bel piede,<br>
+Bell'occhio, bel naso;<br>
+<br>
+Guardate, bel piede, osservate, bell'occhio,<br>
+Toccate, bel naso, il tutto osservate:<br>
+<br>
+E questi mustacchi<br>
+Chiamare si possono<br>
+Trionfi degli uomini,<br>
+Pennacchi d'amor.<br>
+<br>
+<i>Fiordiligi e Dorabella partono con collera</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 12  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Ferrando, Guglielmo e Don Alfonso</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>N. 16 - Terzetto</b><br>
+<br>
+<u>Don Alfonso</u><br>
+E voi ridete?<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Certo, ridiamo.<br>
+<br>
+<u>Don Alfonso</u><br>
+Ma cosa avete?<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Gi&#224; lo sappiamo.<br>
+<br>
+<u>Don Alfonso</u><br>
+Ridete piano!<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Parlate invano.<br>
+<br>
+<u>Don Alfonso</u><br>
+Se vi sentissero,<br>
+Se vi scoprissero,<br>
+Si guasterebbe<br>
+Tutto l'affar.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>sforzandosi di ridere sottovoce</i><br>
+Ah, che dal ridere<br>
+L'alma dividere,<br>
+Ah, che le viscere<br>
+Sento scoppiar!<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>fra s&#233;</i><br>
+Mi fa da ridere<br>
+Questo lor ridere,<br>
+Ma so che in piangere<br>
+Dee terminar.<br>
+<br>
+<b>Recitativo</b><br>
+<br>
+<u>Don Alfonso</u><br>
+Si pu&#242; sapere un poco<br>
+La cagion di quel riso?<br>
+<br>
+<u>Guglielmo</u><br>
+Oh cospettaccio!<br>
+Non vi pare che abbiam giusta ragione,<br>
+Il mio caro padrone?<br>
+<br>
+<u>Ferrando</u><br>
+<i>scherzando</i><br>
+Quanto pagar volete,<br>
+E a monte &#232; la scommessa?<br>
+<br>
+<u>Guglielmo</u><br>
+<i>scherzando</i><br>
+Pagate la met&#224;.<br>
+<br>
+<u>Ferrando</u><br>
+<i>come sopra</i><br>
+Pagate solo<br>
+Ventiquattro zecchini.<br>
+<br>
+<u>Don Alfonso</u><br>
+Poveri innocentini!<br>
+Venite qua, vi voglio<br>
+Porre il ditino in bocca!<br>
+<br>
+<u>Guglielmo</u><br>
+E avete ancora<br>
+Coraggio di fiatar?<br>
+<br>
+<u>Don Alfonso</u><br>
+Avanti sera<br>
+Ci parlerem.<br>
+<br>
+<u>Ferrando</u><br>
+Quando volete.<br>
+<br>
+<u>Don Alfonso</u><br>
+Intanto,<br>
+Silenzio e ubbidienza<br>
+Fino a doman mattina.<br>
+<br>
+<u>Guglielmo</u><br>
+Siam soldati,<br>
+E amiam la disciplina.<br>
+<br>
+<u>Don Alfonso</u><br>
+Orbene, andate un poco<br>
+Ad attendermi entrambi in giardinetto,<br>
+Col&#224; vi mander&#242; gli ordini miei.<br>
+<br>
+<u>Guglielmo</u><br>
+Ed oggi non si mangia?<br>
+<br>
+<u>Ferrando</u><br>
+Cosa serve?<br>
+A battaglia finita<br>
+Fia la cena per noi pi&#249; saporita.<br>
+<br>
+<b>N. 17 - Aria</b><br>
+<br>
+<u>Ferrando</u><br>
+Un'aura amorosa<br>
+Del nostro tesoro<br>
+Un dolce ristoro<br>
+Al cor porger&#224;;<br>
+<br>
+Al cor che, nudrito<br>
+Da speme, da amore,<br>
+Di un'esca migliore<br>
+Bisogno non ha.<br>
+<br>
+<i>Ferrando e Guglielmo partono</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 13  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Don Alfonso solo; poi Despina</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Don Alfonso</u><br>
+Oh, la faria da ridere: s&#236; poche<br>
+Son le donne costanti, in questo mondo,<br>
+E qui ve ne son due!<br>
+Non sar&#224; nulla...<br>
+<i>Entra Despina</i><br>
+Vieni, vieni, fanciulla, e dimmi un poco<br>
+Dove sono e che fan le tue padrone.<br>
+<br>
+<u>Despina</u><br>
+Le povere buffone<br>
+Stanno nel giardinetto<br>
+A lagnarsi coll'aria e colle mosche<br>
+D'aver perso gli amanti.<br>
+<br>
+<u>Don Alfonso</u><br>
+E come credi<br>
+Che l'affar finir&#224;?<br>
+Vogliam sperare<br>
+Che faranno giudizio?<br>
+<br>
+<u>Despina</u><br>
+Io lo farei;<br>
+E dove piangon esse io riderei.<br>
+Disperarsi, strozzarsi<br>
+Perch&#233; parte un amante?<br>
+Guardate che pazzia!<br>
+Se ne pigliano due, s'uno va via.<br>
+<br>
+<u>Don Alfonso</u><br>
+Brava, questa &#232; prudenza.<br>
+<i>fra s&#233;</i><br>
+Bisogna impuntigliarla.<br>
+<br>
+<u>Despina</u><br>
+E legge di natura,<br>
+E non prudenza sola.<br>
+Amor cos'&#232;?<br>
+Piacer, comodo, gusto,<br>
+Gioia, divertimento,<br>
+Passatempo, allegria: non &#232; pi&#249; amore<br>
+Se incomodo diventa,<br>
+Se invece di piacer nuoce e tormenta.<br>
+<br>
+<u>Don Alfonso</u><br>
+Ma intanto quelle pazze...<br>
+<br>
+<u>Despina</u><br>
+Quelle pazze<br>
+Faranno a modo nostro.<br>
+&#200; buon che sappiano<br>
+D'essere amate da color.<br>
+<br>
+<u>Don Alfonso</u><br>
+Lo sanno.<br>
+<br>
+<u>Despina</u><br>
+Dunque riameranno.<br>
+&#171;Diglielo&#187;, si suol dire,<br>
+&#171;E lascia fare al diavolo&#187;.<br>
+<br>
+<u>Don Alfonso</u><br>
+Ma come<br>
+Far vuoi perch&#233; ritornino<br>
+Or che partiti sono, e che li sentano<br>
+E tentare si lascino<br>
+Queste due bestioline?<br>
+<br>
+<u>Despina</u><br>
+A me lasciate<br>
+La briglia di condur tutta la macchina.<br>
+Quando Despina macchina una cosa<br>
+Non pu&#242; mancar d'effetto: ho gi&#224; menati<br>
+Mill'uomini pel naso,<br>
+Sapr&#242; menar due femmine.<br>
+Son ricchi i due mons&#249; mustacchi?<br>
+<br>
+<u>Don Alfonso</u><br>
+Son ricchissimi.<br>
+<br>
+<u>Despina</u><br>
+Dove son?<br>
+<br>
+<u>Don Alfonso</u><br>
+Sulla strada<br>
+Attendendo mi stanno.<br>
+<br>
+<u>Despina</u><br>
+Ite e sul fatto<br>
+Per la picciola porta<br>
+A me riconduceteli; v'aspetto<br>
+Nella camera mia.<br>
+Purch&#233; tutto facciate<br>
+Quel ch'io v'ordiner&#242;, pria di domani<br>
+I vostri amici canteran vittoria;<br>
+Ed essi avranno il gusto, ed io la gloria.<br>
+<i>Partono</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 14  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Giardinetto gentile; due sof&#224; d 'erba ai lati.<br>
+Fiordiligi e Dorabella</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>N. 18 - Finale</b><br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Ah, che tutta in un momento<br>
+Si cangi&#242; la sorte mia,<br>
+Ah, che un mar pien di tormento<br>
+&#200; la vita ormai per me!<br>
+<br>
+Finch&#233; meco il caro bene<br>
+Mi lasciar le ingrate stelle,<br>
+Non sapea cos'eran pene,<br>
+Non sapea languir cos'&#232;<br>
+<br>
+Ah, che tutta in un momento<br>
+Si cangi&#242; la sorte mia...<br>
+Ah, che un mar pien di tormento<br>
+&#200; la vita ormai per me!   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 15  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi e Dorabella; Ferrando, Guglielmo e Don Alfonso; poi Despina</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><u>Ferrando e Guglielmo</u><br>
+<i>di dentro</i><br>
+Si mora, s&#236;, si mora<br>
+Onde appagar le ingrate.<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>di dentro</i><br>
+C'&#232; una speranza ancora;<br>
+Non fate, o Dei, non fate!<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Stelle, che grida orribili!<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>come sopra</i><br>
+Lasciatemi!<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>come sopra</i><br>
+Aspettate!<br>
+<i>Ferrando e Guglielmo, portando ciascuno una boccetta, entrano seguiti da Don Alfonso</i><br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+L'arsenico mi liberi<br>
+Di tanta crudelt&#224;!<br>
+<i>Bevono e gittan via il nappo. Nel voltarsi vedono le due donne</i><br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Stelle, un velen fu quello?<br>
+<br>
+<u>Don Alfonso</u><br>
+Veleno buono e bello,<br>
+Che ad essi in pochi istanti<br>
+La vita toglier&#224;.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Il tragico spettacolo<br>
+Gelare il cor mi fa!<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Barbare, avvicinatevi;<br>
+D'un disperato affetto<br>
+Mirate il triste effetto<br>
+E abbiate almen piet&#224;.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Il tragico spettacolo<br>
+Gelare il cor mi fa!<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Ah, che del sole il raggio<br>
+Fosco per me diventa!<br>
+<br>
+<u>Don Alfonso, Fiordiligi e Dorabella</u><br>
+Tremo: le fibre e l'anima<br>
+Par che mancar si senta,<br>
+N&#233; pu&#242; la lingua o il labbro<br>
+Accenti articolar!<br>
+<i>Ferrando e Guglielmo cadono sopra i banchi d'erba</i><br>
+<br>
+<u>Don Alfonso</u><br>
+Giacch&#233; a morir vicini<br>
+Sono quei meschinelli,<br>
+Pietade almeno a quelli<br>
+Cercate di mostrar.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Gente, accorrete, gente!<br>
+Nessuno, oddio, ci sente!<br>
+Despina!<br>
+<br>
+<u>Despina</u><br>
+<i>di dentro</i><br>
+Chi mi chiama?<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Despina!<br>
+<br>
+<u>Despina</u><br>
+<i>entrando in scena</i><br>
+Cosa vedo!<br>
+Morti i meschini io credo,<br>
+O prossimi a spirar!<br>
+<br>
+<u>Don Alfonso</u><br>
+Ah, che purtroppo &#232; vero!<br>
+Furenti, disperati,<br>
+Si sono avvelenati.<br>
+Oh, amore singolar!<br>
+<br>
+<u>Despina</u><br>
+Abbandonar i miseri<br>
+Saria per voi vergogna:<br>
+Soccorrerli bisogna.<br>
+<br>
+<u>Fiordiligi, Dorabella e Don Alfonso</u><br>
+Cosa possiam mai far?<br>
+<br>
+<u>Despina</u><br>
+Di vita ancor dan segno;<br>
+Colle pietose mani<br>
+Fate un po' lor sostegno.<br>
+<i>a Don Alfonso</i><br>
+E voi con me correte:<br>
+Un medico, un antidoto<br>
+Voliamo a ricercar.<br>
+<i>Despina e Don Alfonso partono</i><br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Dei, che cimento &#232; questo!<br>
+Evento pi&#249; funesto<br>
+Non si potea trovar.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>fra s&#233;</i><br>
+Pi&#249; bella commediola<br>
+Non si potea trovar!<br>
+<i>ad alta voce</i><br>
+Ah!<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+<i>stando lontano dagli amanti</i><br>
+Sospiran gli infelici.<br>
+<br>
+<u>Fiordiligi</u><br>
+Che facciamo?<br>
+<br>
+<u>Dorabella</u><br>
+Tu che dici?<br>
+<br>
+<u>Fiordiligi</u><br>
+In momenti s&#236; dolenti,<br>
+Chi potriali abbandonar?<br>
+<br>
+<u>Dorabella</u><br>
+<i>si accosta un poco</i><br>
+Che figure interessanti!<br>
+<br>
+<u>Fiordiligi</u><br>
+<i>si accosta un poco</i><br>
+Possiam farci un poco avanti.<br>
+<br>
+<u>Dorabella</u><br>
+Ha freddissima la testa.<br>
+<br>
+<u>Fiordiligi</u><br>
+Fredda fredda &#232; ancora questa.<br>
+<br>
+<u>Dorabella</u><br>
+Ed il polso?<br>
+<br>
+<u>Fiordiligi</u><br>
+Io non gliel sento.<br>
+<br>
+<u>Dorabella</u><br>
+Questo batte lento lento.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Ah, se tarda ancor l'aita,<br>
+Speme pi&#249; non v'&#232; di vita!<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>fra s&#233;</i><br>
+Pi&#249; domestiche e trattabili<br>
+Sono entrambe diventate;<br>
+Sta' a veder che lor pietade<br>
+Va in amore a terminar.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Poverini! La lor morte<br>
+Mi farebbe lagrimar.   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 16  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi, Dorabella, Ferrando, Guglielmo; Despina travestita da medico e Don Alfonso</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><u>Don Alfonso</u><br>
+Eccovi il medico,<br>
+Signore belle!<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>fra s&#233;</i><br>
+Despina in maschera:<br>
+Che trista pelle!<br>
+<br>
+<u>Despina</u><br>
+Salvete, amabiles<br>
+Buonae puellae!<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Parla un linguaggio<br>
+Che non sappiamo.<br>
+<br>
+<u>Despina</u><br>
+Come comandano<br>
+Dunque parliamo:<br>
+So il greco e l'arabo,<br>
+So il turco e il vandalo;<br>
+Lo svevo e il tartaro<br>
+So ancor parlar.<br>
+<br>
+<u>Don Alfonso</u><br>
+Tanti linguaggi<br>
+Per s&#233; conservi.<br>
+Quei miserabili<br>
+Per ora osservi;<br>
+Preso hanno il tossico,<br>
+Che si pu&#242; far?<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Signor dottore,<br>
+Che si pu&#242; far?<br>
+<br>
+<u>Despina</u><br>
+<i>tocca il polso e la fronte all'uno e indi all'altro</i><br>
+Saper bisognami<br>
+Pria la cagione,<br>
+E quinci l'indole<br>
+Della pozione:<br>
+Se calda o frigida,<br>
+Se poca o molta,<br>
+Se in una volta<br>
+Bebberla o in pi&#249;.<br>
+<br>
+<u>Fiordiligi, Dorabella e Don Alfonso</u><br>
+Preso han l'arsenico,<br>
+Signor dottore;<br>
+Qui dentro il bebbero.<br>
+La causa &#232; amore,<br>
+Ed in un sorso<br>
+Se 'l mandar gi&#249;.<br>
+<br>
+<u>Despina</u><br>
+Non vi affannate,<br>
+Non vi turbate:<br>
+Ecco una prova<br>
+Di mia virt&#249;.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Egli ha di un ferro<br>
+La man fornita.<br>
+<br>
+<u>Despina</u><br>
+<i>tocca con un pezzo di calamita la testa ai finti infermi e striscia dolcemente i loro corpi per lungo</i><br>
+Questo &#232; quel pezzo<br>
+Di calamita,<br>
+Pietra mesmerica,<br>
+Ch'ebbe l'origine<br>
+Nell'Alemagna,<br>
+Che poi s&#236; celebre<br>
+L&#224; in Francia fu.<br>
+<br>
+<u>Fiordiligi, Dorabella e Don Alfonso</u><br>
+Come si muovono,<br>
+Torcono, scuotono,<br>
+In terra il cranio<br>
+Presto percuotono.<br>
+<br>
+<u>Despina</u><br>
+Ah, lor la fronte<br>
+Tenete su.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Eccoci pronte!<br>
+<i>metton la mano sulla fronte dei due amanti</i><br>
+<br>
+<u>Despina</u><br>
+Tenete forte!<br>
+Corraggio; or liberi<br>
+Siete da morte.<br>
+<br>
+<u>Fiordiligi, Dorabella e Don Alfonso</u><br>
+Attorno guardano,<br>
+Forze riprendono.<br>
+Ah, questo medico<br>
+Vale un Per&#249;!<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>sorgendo in piedi</i><br>
+Dove son? che loco &#232; questo?<br>
+Chi &#232; colui? Color chi sono?<br>
+Son di Giove innanzi al trono?<br>
+<i>Ferrando a Fiordaligi, e Guglielmo a Dorabella</i><br>
+Sei tu Palla o Citerea?<br>
+No, tu sei l'alma mia Dea!<br>
+Ti ravviso al dolce viso<br>
+E alla man ch'or ben conosco<br>
+E che sola &#232; il mio tesor.<br>
+<i>abbracciano le amanti teneramente e bacian loro la mano</i><br>
+<br>
+<u>Despina e Don Alfonso</u><br>
+Sono effetti ancor del tosco:<br>
+Non abbiate alcun timor.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Sar&#224; ver, ma tante smorfie<br>
+Fanno torto al nostro onor.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>fra s&#233;</i><br>
+Dalla voglia ch'ho di ridere<br>
+Il polmon mi scoppia or or.<br>
+<i>Ferrando a Fiordiligi, e Guglielmo a Dorabella</i><br>
+Per piet&#224;. bell'idol mio...<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Pi&#249; resister non poss'io.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>come sopra</i><br>
+...Volgi a me le luci liete!<br>
+<br>
+<u>Despina e Don Alfonso</u><br>
+In poch'ore, lo vedrete,<br>
+Per virt&#249; del magnetismo<br>
+Finir&#224; quel parossismo,<br>
+Torneranno al primo umor.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i></i><br>
+<br>
+<br>
+<i>come sopra</i><br>
+Dammi un bacio, o mio tesoro;<br>
+Un sol bacio, o qui mi moro.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Stelle, un bacio?<br>
+<br>
+<u>Despina</u><br>
+Secondate<br>
+Per effetto di bontate.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Ah, che troppo si richiede<br>
+Da una fida onesta amante!<br>
+Oltraggiata &#232; la mia fede,<br>
+Oltraggiato &#232; questo cor!<br>
+<br>
+<u>Despina, Ferrando, Guglielmo e Don Alfonso</u><br>
+<i>fra s&#233;</i><br>
+Un quadretto pi&#249; giocondo<br>
+Non si vide in tutto il mondo;<br>
+Quel che pi&#249; mi fa da ridere<br>
+&#200; quell'ira e quel furor.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Disperati, attossicati,<br>
+Ite al diavol quanti siete;<br>
+Tardi inver vi pentirete<br>
+Se pi&#249; cresce il mio furor!<br>
+<br>
+<br>
+<u>Despina e Don Alfonso</u><br>
+<i>fra s&#233;</i><br>
+Un quadretto pi&#249; giocondo<br>
+Non si vide in tutto il mondo.<br>
+Quel che pi&#249; mi fa da ridere<br>
+&#200; quell'ira e quel furor.<br>
+Ch'io ben so che tanto foco<br>
+Cangerassi in quel d'amor.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>fra s&#233;</i><br>
+Un quadretto pi&#249; giocondo<br>
+Non si vide in tutto il mondo.<br>
+Ma non so se finta o vera<br>
+Sian quell'ira e quel furor.<br>
+N&#233; vorrei che tanto foco<br>
+Terminasse in quel d'amor.   </td></tr><tr>   <td colspan=2 align=center><h2><a name="#Act2">Act 2</a></h2>  </td></tr><tr>   <td colspan=2 align=center><h3>Scene 1  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Camera.<br>
+Fiordiligi, Dorabella e Despina.</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Despina</u><br>
+Andate l&#224;, che siete<br>
+Due bizzarre ragazze!<br>
+<br>
+<u>Fiordiligi</u><br>
+Oh, cospettaccio!<br>
+Cosa pretenderesti?<br>
+<br>
+<u>Despina</u><br>
+Per me nulla.<br>
+<br>
+<u>Fiordiligi</u><br>
+Per chi dunque?<br>
+<br>
+<u>Despina</u><br>
+Per voi.<br>
+<br>
+<u>Dorabella</u><br>
+Per noi?<br>
+<br>
+<u>Despina</u><br>
+Per voi:<br>
+Siete voi donne, o no?<br>
+<br>
+<u>Fiordiligi</u><br>
+E per questo?<br>
+<br>
+<u>Despina</u><br>
+E per questo<br>
+Dovete far da donne.<br>
+<br>
+<u>Dorabella</u><br>
+Cio&#232;?<br>
+<br>
+<u>Despina</u><br>
+Trattar l'amore en bagatelle;<br>
+Le occasioni belle<br>
+Non negliger giammai; cangiar a tempo,<br>
+A tempo esser costanti;<br>
+Coquettizzar con grazia;<br>
+Prevenir la disgrazia, s&#236; comune<br>
+A chi si fida in uomo;<br>
+Mangiar il fico e non gittare il pomo.<br>
+<br>
+<u>Fiordiligi</u><br>
+<i>fra s&#233;</i><br>
+Che diavolo!<br>
+<i>a Despina</i><br>
+Tai cose<br>
+Falle tu, se n'hai voglia.<br>
+<br>
+<u>Despina</u><br>
+Io gi&#224; le faccio.<br>
+Ma vorrei che anche voi<br>
+Per gloria del bel sesso,<br>
+Faceste un po' lo stesso. Per esemplo,<br>
+I vostri Ganimedi<br>
+Son andati alla guerra? Infin che tornano<br>
+Fate alla militare: reclutate.<br>
+<br>
+<u>Dorabella</u><br>
+Il cielo ce ne guardi!<br>
+<br>
+<u>Despina</u><br>
+Eh, che noi siamo in terra, e non in cielo!<br>
+Fidatevi al mio zelo: gi&#224; ch&#233; questi<br>
+Forastieri v'adorano,<br>
+Lasciatevi adorar. Son ricchi, belli,<br>
+Nobili, generosi, come fede<br>
+Fece a voi Don Alfonso; avean coraggio<br>
+di morire per voi; questi son merti<br>
+Che sprezzar non si denno<br>
+Da giovani qual voi belle e galanti,<br>
+Che pon star senza amor, non senza amanti.<br>
+<i>fra s&#233;</i><br>
+Par che ci trovin gusto.<br>
+<br>
+<u>Fiordiligi</u><br>
+Per Bacco, ci faresti<br>
+Far delle belle cose!<br>
+Credi tu che vogliamo<br>
+Favola diventar degli oziosi?<br>
+Ai nostri cari sposi<br>
+Credi tu che vogliam dar tal tormento?<br>
+<br>
+<u>Despina</u><br>
+E chi dice che abbiate<br>
+A far loro alcun torto?<br>
+<i>fra s&#233;</i><br>
+Amiche, siamo in porto!<br>
+<br>
+<u>Dorabella</u><br>
+Non ti pare che<br>
+Sia torto bastante<br>
+Se noto si facesse<br>
+Che trattiamo costor?<br>
+<br>
+<u>Despina</u><br>
+Anche per questo<br>
+C'&#232; un mezzo sicurissimo:<br>
+Io voglio sparger fama<br>
+Che vengono da me.<br>
+<br>
+<u>Dorabella</u><br>
+Chi vuoi che il creda?<br>
+<br>
+<u>Despina</u><br>
+Oh bella! Non ha forse<br>
+Merto una cameriera<br>
+D'aver due cicisbei? Di me fidatevi.<br>
+<br>
+<u>Fiordiligi</u><br>
+No, no; son troppo audaci,<br>
+Questi tuoi forastieri.<br>
+Non ebber la baldanza<br>
+Fin di chieder dei baci?<br>
+<br>
+<u>Despina</u><br>
+<i>fra s&#233;</i><br>
+Che disgrazia!<br>
+<i>alle padrone</i><br>
+Io posso assicurarvi<br>
+Che le cose che han fatto<br>
+Furo effetti del tossico che han preso:<br>
+Convulsioni, deliri,<br>
+Follie, vaneggiamenti.<br>
+Ma or vedrete come son discreti,<br>
+Manierosi, modesti e mansueti.<br>
+Lasciateli venir.<br>
+<br>
+<u>Dorabella</u><br>
+E poi?<br>
+<br>
+<u>Despina</u><br>
+E poi...<br>
+Caspita, fate voi!<br>
+<i>fra s&#233;</i><br>
+L'ho detto che cadrebbero.<br>
+<br>
+<u>Fiordiligi</u><br>
+Cosa dobbiamo far?<br>
+<br>
+<u>Despina</u><br>
+Quel che volete:<br>
+Siete d'ossa e di carne<br>
+O cosa siete?<br>
+<br>
+<b>N. 19 - Aria</b><br>
+<br>
+<u>Despina</u><br>
+Una donna a quindici anni<br>
+D&#232;e saper ogni gran moda,<br>
+Dove il diavolo ha la coda,<br>
+Cosa &#232; bene e mal cos'&#232;.<br>
+<br>
+D&#232;e saper le maliziette<br>
+Che innamorano gli amanti,<br>
+Finger riso, finger pianti,<br>
+Inventar i bei perch&#233;.<br>
+<br>
+D&#232;e in un momento<br>
+Dar retta a cento;<br>
+Colle pupille<br>
+Parlar con mille;<br>
+Dar speme a tutti,<br>
+Sien belli o brutti;<br>
+Saper nascondersi<br>
+Senza confondersi;<br>
+Senza arrossire<br>
+Saper mentire;<br>
+E, qual regina<br>
+Dall'alto soglio,<br>
+Col &#171;posso e voglio&#187;<br>
+Farsi ubbidir.<br>
+<i>fra s&#233;</i><br>
+Par ch'abbian gusto<br>
+Di tal dottrina.<br>
+Viva Despina<br>
+Che sa servir!<br>
+<i>parte</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 2  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi e Dorabella</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Fiordiligi</u><br>
+Sorella, cosa dici?<br>
+<br>
+<u>Dorabella</u><br>
+Io son stordita<br>
+Dallo spirto infernal di tal ragazza.<br>
+<br>
+<u>Fiordiligi</u><br>
+Ma credimi, &#232; una pazza.<br>
+Ti par che siamo in caso<br>
+Di seguir suoi consigli?<br>
+<br>
+<u>Dorabella</u><br>
+Oh, certo, se tu pigli<br>
+Pel rovescio il negozio.<br>
+<br>
+<u>Fiordiligi</u><br>
+Anzi, io lo piglio<br>
+Per il suo verso dritto:<br>
+Non credi tu delitto,<br>
+Per due giovani omai promesse spose,<br>
+Il far di queste cose?<br>
+<br>
+<u>Dorabella</u><br>
+Ella non dice<br>
+Che facciamo alcun mal.<br>
+<br>
+<u>Fiordiligi</u><br>
+&#200; mal che basta<br>
+Il far parlar di noi.<br>
+<br>
+<u>Dorabella</u><br>
+Quando si dice<br>
+Che vengon per Despina!<br>
+<br>
+<u>Fiordiligi</u><br>
+Oh, tu sei troppo<br>
+larga di coscienza! E che diran<br>
+Gli sposi nostri?<br>
+<br>
+<u>Dorabella</u><br>
+Nulla:<br>
+O non sapran l'affare,<br>
+Ed &#232; tutto finito;<br>
+O sapran qualche cosa, e allor diremo<br>
+Che vennero per lei.<br>
+<br>
+<u>Fiordiligi</u><br>
+Ma i nostri cori?<br>
+<br>
+<u>Dorabella</u><br>
+Restano quel che sono:<br>
+Per divertirsi un poco<br>
+E non morire<br>
+Dalla malinconia<br>
+Non si manca di f&#232;, sorella mia.<br>
+<br>
+<u>Fiordiligi</u><br>
+Questo &#232; ver.<br>
+<br>
+<u>Dorabella</u><br>
+Dunque?<br>
+<br>
+<u>Fiordiligi</u><br>
+Dunque,<br>
+Fa un po' tu: ma non voglio<br>
+Aver la colpa se poi nasce un imbroglio.<br>
+<br>
+<u>Dorabella</u><br>
+Che imbroglio nascer deve<br>
+Con tanta precauzion? Per altro ascolta:<br>
+Per intenderci bene,<br>
+Qual vuoi sceglier per te de' due Narcisi?<br>
+<br>
+<u>Fiordiligi</u><br>
+Decidi tu, sorella.<br>
+<br>
+<u>Dorabella</u><br>
+Io gi&#224; decisi.<br>
+<br>
+<b>N. 20 - Duetto</b><br>
+<br>
+<u>Dorabella</u><br>
+Prender&#242; quel brunettino,<br>
+Che pi&#249; lepido mi par.<br>
+<br>
+<u>Fiordiligi</u><br>
+Ed intanto io col biondino<br>
+Vo' un po' ridere e burlar.<br>
+<br>
+<u>Dorabella</u><br>
+Scherzosetta ai dolci detti<br>
+Io di quel risponder&#242;.<br>
+<br>
+<u>Fiordiligi</u><br>
+Sospirando i sospiretti<br>
+Io dell'altro imiter&#242;.<br>
+<br>
+<u>Dorabella</u><br>
+Mi dir&#224;:<br>
+Ben mio, mi moro.<br>
+<br>
+<u>Fiordiligi</u><br>
+Mi dir&#224;:<br>
+Mio bel tesoro.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Ed intanto che diletto,<br>
+Che spassetto<br>
+Io prover&#242;!<br>
+<br>
+<i>partono e s'incontrano in Don Alfonso</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 3  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi, Dorabella e Don Alfonso</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Don Alfonso</u><br>
+Ah, correte al giardino,<br>
+Le mie care ragazze! che allegria!<br>
+Che musica! che canto!<br>
+Che brillante spettacolo! che incanto!<br>
+Fate presto, correte!<br>
+<br>
+<u>Dorabella</u><br>
+Che diamine esser pu&#242;?<br>
+<br>
+<u>Don Alfonso</u><br>
+Tosto vedrete.<br>
+<br>
+<i>partono</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 4  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Giardino alla riva del mare con sedili d'erba e due tavolini di pietra.<br>
+Alla sponda una barca ornata di fiori.<br>
+Ferrando, Guglielmo, Despina, Fiordiligi, Dorabella, Don Alfonso, marinai e servi.<br>
+<br>
+Ferrando e Guglielmo con una banda di suonatori e coro di marinai - cantatori e cantatrici - nella barca; Despina nel giardino; Fiordiligi e Dorabella, accompagnate da Don Alfonso, vengono da lato; servi riccamente vestiti</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>N. 21 - Duetto (con Coro)</b><br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Secondate, aurette amiche,<br>
+Secondate i miei desiri,<br>
+E portate i miei sospiri<br>
+Alla Dea di questo cor.<br>
+<br>
+Voi che udiste mille volte<br>
+Il tenor delle mie pene,<br>
+Ripetete al caro bene<br>
+Tutto quel che udiste allor.<br>
+<br>
+<u>Coro</u><br>
+Secondate, aurette amiche,<br>
+Il desir di s&#236; bei cor.<br>
+<br>
+<i>Nel tempo del ritornello di questo coro, Ferrando e Guglielmo scendono con catene di fiori; Don Alfonso e Despina li conducono davanti le due amanti, che resteranno ammutite ed attonite</i><br>
+<br>
+<b>Recitativo</b><br>
+<br>
+<u>Don Alfonso</u><br>
+<i>ai servi che portano bacili con fiori</i><br>
+Il tutto deponete<br>
+Sopra quei tavolini, e nella barca<br>
+Ritiratevi, amici.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Cos'&#232; tal mascherata?<br>
+<br>
+<u>Despina</u><br>
+<i>a Ferrando e Guglielmo</i><br>
+Animo, via, coraggio: avete perso<br>
+L'uso della favella?<br>
+<br>
+<i>La barca s'allontana dalla sponda</i><br>
+<br>
+<u>Ferrando</u><br>
+Io tremo e palpito<br>
+Dalla testa alle piante.<br>
+<br>
+<u>Guglielmo</u><br>
+Amor lega le membra a vero amante.<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>alle donne</i><br>
+Da brave, incoraggiateli.<br>
+<br>
+<u>Fiordiligi</u><br>
+<i>agli amanti</i><br>
+Parlate.<br>
+<br>
+<u>Dorabella</u><br>
+<i>agli amanti</i><br>
+Liberi dite pur quel che bramate.<br>
+<br>
+<u>Ferrando</u><br>
+Madama...<br>
+<br>
+<u>Guglielmo</u><br>
+Anzi, madame...<br>
+<br>
+<u>Ferrando</u><br>
+<i>a Guglielmo</i><br>
+Parla pur tu.<br>
+<br>
+<u>Guglielmo</u><br>
+<i>a Ferrando</i><br>
+No, no, parla pur tu.<br>
+<br>
+<u>Don Alfonso</u><br>
+Oh cospetto del diavolo,<br>
+Lasciate tali smorfie<br>
+Del secolo passato. Despinetta,<br>
+Terminiam questa festa,<br>
+Fa' tu con lei quel ch'io far&#242; con questa.<br>
+<br>
+<b>N. 22 - Quartetto</b><br>
+<br>
+<u>Don Alfonso</u><br>
+<i>prende per mano Dorabella, mentre Despina prende Fiordiligi</i><br>
+La mano a me date,<br>
+Movetevi un po'.<br>
+<i>agli amanti</i><br>
+Se voi non parlate,<br>
+Per voi parler&#242;.<br>
+<i>alle signore</i><br>
+Perdono vi chiede<br>
+Un schiavo tremante;<br>
+V'offese, lo vede,<br>
+Ma solo un istante.<br>
+Or pena, ma tace...<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>ripetono l'ultima parola con la stessa cantilena</i><br>
+...Tace...<br>
+<br>
+<u>Don Alfonso</u><br>
+Or lasciavi in pace...<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>come sopra</i><br>
+...In pace...<br>
+<br>
+<u>Don Alfonso</u><br>
+Non pu&#242; quel che vuole,<br>
+Vorr&#224; quel che pu&#242;.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>ripetono i due versi interi con un sospiro</i><br>
+Non pu&#242; quel che vuole,<br>
+Vorr&#224; quel che pu&#242;.<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>alle ragazze</i><br>
+Su via rispondete,<br>
+Guardate e ridete?<br>
+<br>
+<u>Despina</u><br>
+<i>mettendosi davanti alle due ragazze</i><br>
+Per voi la risposta<br>
+A loro dar&#242;.<br>
+<br>
+Quello che &#232; stato &#232; stato,<br>
+Scordiamci del passato.<br>
+Rompasi omai quel laccio,<br>
+Segno di servit&#249;.<br>
+<br>
+<i>Despina prende la mano di Dorabella, Don Alfonso quella di Fiordiligi; e fan rompere i lacci agli amanti, cui mettono al braccio dei medesimi</i><br>
+<br>
+A me porgete il braccio,<br>
+N&#233; sospirate pi&#249;.<br>
+<br>
+<u>Despina e Don Alfonso</u><br>
+<i>a parte, sottovoce</i><br>
+Per carit&#224;, partiamo:<br>
+Quel che san far veggiamo;<br>
+Le stimo pi&#249; del diavolo<br>
+S'ora non cascan gi&#249;.<br>
+<br>
+<i>partono</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 5  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Guglielmo a braccio di Dorabella, Ferrando e Fiordiligi senza darsi braccio.<br>
+Fanno una piccola scena muta guardandosi, sospirando, ridendo etc.</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Fiordiligi</u><br>
+Oh che bella giornata!<br>
+<br>
+<u>Ferrando</u><br>
+Caldetta anzi che no.<br>
+<br>
+<u>Dorabella</u><br>
+Che vezzosi arboscelli!<br>
+<br>
+<u>Guglielmo</u><br>
+Certo, certo: son belli,<br>
+Han pi&#249; foglie che frutti.<br>
+<br>
+<u>Fiordiligi</u><br>
+Quei viali<br>
+Come son leggiadri.<br>
+Volete passeggiar?<br>
+<br>
+<u>Ferrando</u><br>
+Son pronto, o cara,<br>
+Ad ogni vostro cenno.<br>
+<br>
+<u>Fiordiligi</u><br>
+Troppa grazia!<br>
+<br>
+<u>Ferrando</u><br>
+<i>a Guglielmo, nel passare</i><br>
+Eccoci alla gran crisi.<br>
+<br>
+<u>Fiordiligi</u><br>
+Cosa gli avete detto?<br>
+<br>
+<u>Ferrando</u><br>
+Eh, gli raccomandai<br>
+Di divertirla bene.<br>
+<br>
+<u>Dorabella</u><br>
+<i>a Guglielmo</i><br>
+Passeggiamo anche noi.<br>
+<br>
+<u>Guglielmo</u><br>
+Come vi piace.<br>
+<i>Passeggiano. - Dopo un momento di silenzio</i><br>
+Ahim&#232;!<br>
+<br>
+<u>Dorabella</u><br>
+Che cosa avete?<br>
+<br>
+<i>gli altri due fanno scena muta in lontananza</i><br>
+<br>
+<u>Guglielmo</u><br>
+Io mi sento s&#236; male,<br>
+S&#236; male, anima mia,<br>
+Che mi par di morire.<br>
+<br>
+<u>Dorabella</u><br>
+<i>fra s&#233;</i><br>
+Non otterr&#224; nientissimo.<br>
+<i>forte</i><br>
+Saranno rimasugli<br>
+Del velen che beveste.<br>
+<br>
+<u>Guglielmo</u><br>
+<i>con fuoco</i><br>
+Ah, che un veleno assai<br>
+Pi&#249; forte io bevo<br>
+In que' crudi e focosi<br>
+Mongibelli amorosi!<br>
+<br>
+<u>Dorabella</u><br>
+Sar&#224; veleno calido:<br>
+Fatevi un poco fresco.<br>
+<br>
+<i>gli altri due entrano in atto di passeggiare</i><br>
+<br>
+<u>Guglielmo</u><br>
+Ingrata, voi burlate<br>
+Ed intanto io mi moro!<br>
+<i>fra s&#233;</i><br>
+Son spariti:<br>
+Dove diamin son iti?<br>
+<br>
+<u>Dorabella</u><br>
+Eh, via, non fate...<br>
+<br>
+<u>Guglielmo</u><br>
+Io mi moro, crudele, e voi burlate?<br>
+<br>
+<u>Dorabella</u><br>
+Io burlo? io burlo?<br>
+<br>
+<u>Guglielmo</u><br>
+Dunque<br>
+Datemi qualche segno, anima bella,<br>
+Della vostra piet&#224;.<br>
+<br>
+<u>Dorabella</u><br>
+Due, se volete;<br>
+Dite quel che far deggio, e lo vedrete.<br>
+<br>
+<u>Guglielmo</u><br>
+<i>fra s&#233;</i><br>
+Scherza, o dice davvero?<br>
+<i>forte, mostrandole un ciondolo</i><br>
+Questa picciola offerta<br>
+D'accettare degnatevi.<br>
+<br>
+<u>Dorabella</u><br>
+Un core?<br>
+<br>
+<u>Guglielmo</u><br>
+Un core: &#232; simbolo di quello<br>
+Ch'arde, languisce e spasima per voi.<br>
+<br>
+<u>Dorabella</u><br>
+<i>fra s&#233;</i><br>
+Che dono prezioso!<br>
+<br>
+<u>Guglielmo</u><br>
+L'accettate?<br>
+<br>
+<u>Dorabella</u><br>
+Crudele!<br>
+Di sedur non tentate un cor fedele.<br>
+<br>
+<u>Guglielmo</u><br>
+<i>fra s&#233;</i><br>
+La montagna vacilla.<br>
+Mi spiace; ma impegnato<br>
+&#200; l'onor di soldato.<br>
+<i>a Dorabella</i><br>
+V'adoro!<br>
+<br>
+<u>Dorabella</u><br>
+Per piet&#224;...<br>
+<br>
+<u>Guglielmo</u><br>
+Son tutto vostro!<br>
+<br>
+<u>Dorabella</u><br>
+Oh, Dei!<br>
+<br>
+<u>Guglielmo</u><br>
+Cedete, o cara!<br>
+<br>
+<u>Dorabella</u><br>
+Mi farete morir...<br>
+<br>
+<u>Guglielmo</u><br>
+Morremo insieme,<br>
+Amorosa mia speme.<br>
+L'accettate?<br>
+<br>
+<u>Dorabella</u><br>
+<i>dopo breve intervallo, con un sospiro</i><br>
+L'accetto.<br>
+<br>
+<u>Guglielmo</u><br>
+<i>fra s&#233;</i><br>
+Infelice Ferrando!<br>
+<i>a Dorabella</i><br>
+O che diletto!<br>
+<br>
+<b>N. 23 - Duetto</b><br>
+<br>
+<u>Guglielmo</u><br>
+Il core vi dono,<br>
+Bell'idolo mio;<br>
+Ma il vostro vo' anch'io,<br>
+Via, datelo a me.<br>
+<br>
+<u>Dorabella</u><br>
+Mel date, lo prendo,<br>
+Ma il mio non vi rendo:<br>
+Invan mel chiedete,<br>
+Pi&#249; meco ei non &#232;.<br>
+<br>
+<u>Guglielmo</u><br>
+Se teco non l'hai,<br>
+Perch&#233; batte qui?<br>
+<br>
+<u>Dorabella</u><br>
+Se a me tu lo dai,<br>
+Che mai balza l&#236;?<br>
+<br>
+<u>Dorabella e Guglielmo</u><br>
+&#200; il mio coricino<br>
+Che pi&#249; non &#232; meco:<br>
+Ei venne a star teco,<br>
+Ei batte cos&#236;.<br>
+<br>
+<u>Guglielmo</u><br>
+<i>Vuol metterle il core dov'ha il ritratto dell'amante</i><br>
+Qui lascia che il metta.<br>
+<br>
+<u>Dorabella</u><br>
+Ei qui non pu&#242; star.<br>
+<br>
+<u>Guglielmo</u><br>
+T'intendo, furbetta.<br>
+<br>
+<u>Dorabella</u><br>
+Che fai?<br>
+<br>
+<u>Guglielmo</u><br>
+Non guardar.<br>
+<i>Le torce dolcemente la faccia dall'altra parte, le cava il ritratto e vi mette il core</i><br>
+<br>
+<u>Dorabella</u><br>
+<i>fra s&#233;</i><br>
+Nel petto un Vesuvio<br>
+D'avere mi par.<br>
+<br>
+<u>Guglielmo</u><br>
+<i>fra s&#233;</i><br>
+Ferrando meschino!<br>
+Possibil non par.<br>
+<i>a Dorabella</i><br>
+L'occhietto a me gira.<br>
+<br>
+<u>Dorabella</u><br>
+Che brami?<br>
+<br>
+<u>Guglielmo</u><br>
+Rimira<br>
+Se meglio pu&#242; andar.<br>
+<br>
+<u>Dorabella e Guglielmo</u><br>
+Oh cambio felice<br>
+Di cori e d'affetti!<br>
+Che nuovi diletti,<br>
+Che dolce penar!<br>
+<br>
+<i>Partono abbracciati</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 6  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi e Ferrando. <br>
+Entra Fiordiligi agitata, seguita da Ferrando</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Ferrando</u><br>
+Barbara! Perch&#233; fuggi?<br>
+<br>
+<u>Fiordiligi</u><br>
+Ho visto un aspide,<br>
+Un'idra, un basilisco!<br>
+<br>
+<u>Ferrando</u><br>
+Ah, crudel, ti capisco!<br>
+L'aspide, l'idra, il basilisco, e quanto<br>
+I libici deserti han di pi&#249; fiero,<br>
+In me solo tu vedi.<br>
+<br>
+<u>Fiordiligi</u><br>
+&#200; vero, &#232; vero!<br>
+Tu vuoi tormi la pace.<br>
+<br>
+<u>Ferrando</u><br>
+Ma per farti felice.<br>
+<br>
+<u>Fiordiligi</u><br>
+Cessa di molestarmi.<br>
+<br>
+<u>Ferrando</u><br>
+Non ti chiedo che un guardo.<br>
+<br>
+<u>Fiordiligi</u><br>
+P&#224;rtiti.<br>
+<br>
+<u>Ferrando</u><br>
+Non sperarlo<br>
+Se pria gli occhi men fieri a me non giri.<br>
+O ciel! Ma tu mi guardi, e poi sospiri?<br>
+<br>
+<b>N. 24 - Aria</b><br>
+<br>
+<u>Ferrando</u><br>
+<i>lietissimo</i><br>
+Ah, lo veggio, quell'anima bella<br>
+Al mio pianto resister non sa;<br>
+Non &#232; fatta per esser rubella<br>
+Agli affetti di amica piet&#224;.<br>
+In quel guardo, in quei cari sospiri<br>
+Dolce raggio lampeggia al mio cor:<br>
+Gi&#224; rispondi a' miei caldi desiri,<br>
+Gi&#224; tu cedi al pi&#249; tenero amor.<br>
+<i>mesto</i><br>
+Ma tu fuggi, spietata, tu taci<br>
+Ed invano mi senti languir?<br>
+Ah, cessate, speranze fallaci:<br>
+La crudel mi condanna a morir.<br>
+<i>parte</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 7  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi sola</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Fiordiligi</u><br>
+Ei parte... senti... ah no... partir si lasci,<br>
+Si tolga ai sguardi miei l'infausto oggetto<br>
+Della mia debolezza. A qual cimento<br>
+Il barbaro mi pose!... Un premio &#232; questo<br>
+Ben dovuto a mie colpe!... In tale istante<br>
+Dovea di nuovo amante<br>
+I sospiri ascoltar? L'altrui querele<br>
+Dovea volger in gioco? Ah, questo core<br>
+A ragione condanni, o giusto amore!<br>
+Io ardo, e l'ardor mio non &#232; pi&#249; effetto<br>
+D'un amor virtuoso: &#232; smania, affanno,<br>
+Rimorso, pentimento,<br>
+Leggerezza, perfidia e tradimento!<br>
+(Guglielmo, anima mia! Perch&#233; sei tanto<br>
+ora lungi da me? Solo potresti...<br>
+ahim&#232;! tu mi detesti,<br>
+mi rigetti, m'aborri... io gi&#224; ti veggio<br>
+minaccioso, sdegnato; io sento<br>
+i rimproveri amari, e il tuo tormento.)<br>
+<br>
+<b>N. 25 - Rond&#242;</b><br>
+<br>
+<u>Fiordiligi</u><br>
+Per piet&#224;, ben mio, perdona<br>
+All'error di un'alma amante;<br>
+Fra quest'ombre e queste piante<br>
+Sempre ascoso, oh Dio, sar&#224;!<br>
+<br>
+Svener&#224; quest'empia voglia<br>
+L'ardir mio, la mia costanza;<br>
+Perder&#224; la rimembranza<br>
+Che vergogna e orror mi fa.<br>
+<br>
+A chi mai manc&#242; di fede<br>
+Questo vano ingrato cor!<br>
+Si dovea miglior mercede,<br>
+Caro bene, al tuo candor.<br>
+<br>
+<i>parte</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 8  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Ferrando e Guglielmo</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Ferrando</u><br>
+<i>lietissimo</i><br>
+Amico, abbiamo vinto!<br>
+<br>
+<u>Guglielmo</u><br>
+Un ambo o un terno?<br>
+<br>
+<u>Ferrando</u><br>
+Una cinquina, amico: Fiordiligi<br>
+&#200; la modestia in carne.<br>
+<br>
+<u>Guglielmo</u><br>
+Niente meno?<br>
+<br>
+<u>Ferrando</u><br>
+Nientissimo. Sta' attento<br>
+E ascolta come fu.<br>
+<br>
+<u>Guglielmo</u><br>
+T'ascolto: di' pur su.<br>
+<br>
+<u>Ferrando</u><br>
+Pel giardinetto,<br>
+Come eravam d'accordo,<br>
+A passeggiar mi metto;<br>
+Le d&#242; il braccio, si parla<br>
+Di mille cose differenti; alfine<br>
+Viensi all'amor.<br>
+<br>
+<u>Guglielmo</u><br>
+Avanti.<br>
+<br>
+<u>Ferrando</u><br>
+Fingo labbra tremanti,<br>
+Fingo di pianger, fingo<br>
+Di morir al suo pi&#232;...<br>
+<br>
+<u>Guglielmo</u><br>
+Bravo assai, per mia f&#232;.<br>
+Ed ella?<br>
+<br>
+<u>Ferrando</u><br>
+Ella da prima<br>
+Ride, scherza, mi burla...<br>
+<br>
+<u>Guglielmo</u><br>
+E poi?<br>
+<br>
+<u>Ferrando</u><br>
+E poi<br>
+Finge d'impietosirsi...<br>
+<br>
+<u>Guglielmo</u><br>
+O cospettaccio!<br>
+<br>
+<u>Ferrando</u><br>
+Alfin scoppia la bomba:<br>
+Pura come colomba<br>
+Al suo caro Guglielmo ella si serba;<br>
+Mi discaccia superba,<br>
+Mi maltratta, mi fugge,<br>
+Testimonio rendendomi e messaggio<br>
+Che una femmina ell'&#232; senza paraggio.<br>
+<br>
+<u>Guglielmo</u><br>
+Bravo tu, bravo io,<br>
+Brava la mia Penelope!<br>
+Lascia un po' ch'io ti abbracci<br>
+Per s&#236; felice augurio,<br>
+O mio fido Mercurio!<br>
+<br>
+<i>si abbracciano</i><br>
+<br>
+<u>Ferrando</u><br>
+E la mia Dorabella?<br>
+Come s'&#232; diportata?<br>
+<i>con trasporto</i><br>
+Ah, non ci ho neppur dubbio! assai conosco<br>
+Quella sensibil alma.<br>
+<br>
+<u>Guglielmo</u><br>
+Eppur un dubbio,<br>
+Parlandoti a quattr'occhi,<br>
+Non saria mal, se tu l'avessi.<br>
+<br>
+<u>Ferrando</u><br>
+Come?<br>
+<br>
+<u>Guglielmo</u><br>
+Dico cos&#236; per dir!<br>
+<i>fra s&#233;</i><br>
+Avrei piacere d'indorargli la pillola.<br>
+<br>
+<u>Ferrando</u><br>
+Stelle! Cesse ella forse<br>
+Alle lusinghe tue? Ah, s'io potessi<br>
+Sospettarlo soltanto!...<br>
+<br>
+<u>Guglielmo</u><br>
+&#200; sempre bene<br>
+Il sospettare un poco in questo mondo.<br>
+<br>
+<u>Ferrando</u><br>
+Eterni Dei! favella: a foco lento<br>
+Non mi far qui morir... ma no, tu vuoi<br>
+Prenderti meco spasso: ella non ama,<br>
+Non adora che me.<br>
+<br>
+<u>Guglielmo</u><br>
+Certo! Anzi in prova<br>
+Di suo amor, di sua fede,<br>
+Questo bel ritrattino ella mi diede.<br>
+<i>gli mostra il ritratto che Dorabella gli ha dato</i><br>
+<br>
+<u>Ferrando</u><br>
+<i>furente</i><br>
+Il mio ritratto!<br>
+Ah, perfida!<br>
+<i>vuol partire</i><br>
+<br>
+<u>Guglielmo</u><br>
+Ove vai?<br>
+<br>
+<u>Ferrando</u><br>
+<i>come sopra</i><br>
+A trarle il cor dal scellerato petto<br>
+E a vendicar il mio tradito affetto.<br>
+<br>
+<u>Guglielmo</u><br>
+Fermati!<br>
+<br>
+<u>Ferrando</u><br>
+<i>risoluto</i><br>
+No, mi lascia!<br>
+<br>
+<u>Guglielmo</u><br>
+Sei tu pazzo?<br>
+Vuoi tu precipitarti<br>
+Per una donna che non val due soldi?<br>
+<i>fra s&#233;</i><br>
+Non vorrei che facesse<br>
+Qualche corbelleria.<br>
+<br>
+<u>Ferrando</u><br>
+Numi! Tante promesse,<br>
+E lagrime, e sospiri, e giuramenti,<br>
+In s&#236; pochi momenti<br>
+Come l'empia obli&#242;?<br>
+<br>
+<u>Guglielmo</u><br>
+Perbacco, io non lo so.<br>
+<br>
+<u>Ferrando</u><br>
+Che fare or deggio?<br>
+A qual partito,<br>
+A qual idea m'appiglio?<br>
+Abbi di me piet&#224;, dammi consiglio.<br>
+<br>
+<u>Guglielmo</u><br>
+Amico, non saprei<br>
+Qual consiglio a te dar.<br>
+<br>
+<u>Ferrando</u><br>
+Barbara! Ingrata!<br>
+In un giorno!... In poche ore!...<br>
+<br>
+<u>Guglielmo</u><br>
+Certo, un caso quest'&#232; da far stupore.<br>
+<br>
+<b>N. 26 - Aria</b><br>
+<br>
+<u>Guglielmo</u><br>
+Donne mie, la fate a tanti,<br>
+Che, se il ver vi deggio dir,<br>
+Se si lagnano gli amanti<br>
+Li comincio a compatir.<br>
+<br>
+Io vo' bene al sesso vostro,<br>
+Lo sapete, ognun lo sa:<br>
+Ogni giorno ve lo mostro,<br>
+Vi d&#242; segno d'amist&#224;;<br>
+<br>
+Ma quel farla a tanti e tanti<br>
+M'avvilisce in verit&#224;.<br>
+<br>
+Mille volte il brando presi<br>
+Per salvar il vostro onor,<br>
+Mille volte vi difesi<br>
+Colla bocca, e pi&#249; col cor.<br>
+<br>
+Ma quel farla a tanti e tanti<br>
+&#200; un vizietto seccator.<br>
+<br>
+Siete vaghe, siete amabili,<br>
+Pi&#249; tesori il ciel vi di&#232;,<br>
+E le grazie vi circondano<br>
+Dalla testa sin ai pi&#232;;<br>
+<br>
+Ma la fate a tanti e tanti,<br>
+Che credibile non &#232;.<br>
+Che, se gridano gli amanti,<br>
+Hanno certo un gran perch&#233;.<br>
+<br>
+<i>parte</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 9  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Ferrando solo; poi Guglielmo e Don Alfonso</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Ferrando</u><br>
+In qual fietro contrasto,<br>
+In qual disordine<br>
+Di pensieri e di affetti io mi ritrovo?<br>
+Tanto insolito e novo &#232; il caso mio,<br>
+Che non altri, non io<br>
+Basto per consigliarmi... Alfonso, Alfonso,<br>
+Quanto rider vorrai<br>
+Della mia stupidezza!<br>
+Ma mi vendicher&#242;: sapr&#242; dal seno<br>
+Cancellar quell'iniqua...<br>
+Cancellarla?<br>
+Troppo, oddio, questo cor per lei mi parla.<br>
+<br>
+<i>qui capita Don Alfonso con Guglielmo, e sta a sentire</i><br>
+<br>
+<b>N. 27 - Cavatina</b><br>
+<br>
+<u>Ferrando</u><br>
+Tradito, schernito<br>
+Dal perfido cor,<br>
+Io sento che ancora<br>
+Quest'alma l'adora,<br>
+Io sento per essa<br>
+Le voci d'amor.<br>
+<br>
+<b>Recitativo</b><br>
+<br>
+<u>Don Alfonso</u><br>
+<i>avvicinandosi a Ferrando</i><br>
+Bravo, questa &#232; costanza!<br>
+<br>
+<u>Ferrando</u><br>
+Andate, o barbaro!<br>
+Per voi misero sono.<br>
+<br>
+<u>Don Alfonso</u><br>
+Via, se sarete buono<br>
+Vi torner&#242; l'antica calma.<br>
+Udite:<br>
+<i>mostrando Guglielmo</i><br>
+Fiordiligi a Guglielmo<br>
+Si conserva fedel, e Dorabella<br>
+Infedel a voi fu.<br>
+<br>
+<u>Ferrando</u><br>
+Per mia vergogna.<br>
+<br>
+<u>Guglielmo</u><br>
+Caro amico, bisogna<br>
+Far delle differenza in ogni cosa.<br>
+Ti pare che una sposa<br>
+Mancar possa a un Guglielmo?<br>
+Un picciuol calcolo,<br>
+Non parlo per lodarmi,<br>
+Se facciamo tra noi... Tu vedi, amico,<br>
+Che un poco pi&#249; di merto...<br>
+<br>
+<u>Don Alfonso</u><br>
+Eh, anch'io lo dico.<br>
+<br>
+<u>Guglielmo</u><br>
+Intanto mi darete<br>
+Cinquanta zecchinetti.<br>
+<br>
+<u>Don Alfonso</u><br>
+Volentieri.<br>
+Pria per&#242; di pagar, vo' che facciamo<br>
+Qualche altra esperienza.<br>
+<br>
+<u>Guglielmo</u><br>
+Come!<br>
+<br>
+<u>Don Alfonso</u><br>
+Abbiate pazienza; infin domani<br>
+Siete entrambi miei schiavi, a me voi deste<br>
+Parola da soldati<br>
+Di far quel ch'io dir&#242;. Venite, io spero<br>
+Mostrarvi ben che folle &#232; quel cervello<br>
+Che sulla frasca ancor vende l'uccello.<br>
+<br>
+<i>partono</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 10  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Camera con diverse porte, specchio e tavolini.<br>
+Dorabella e Despina; poi Fiordiligi.</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Despina</u><br>
+Ora vedo che siete<br>
+Una donna di garbo.<br>
+<br>
+<u>Dorabella</u><br>
+Invan, Despina,<br>
+Di resister tentai: quel demonletto<br>
+Ha un artifizio, un'eloquenza, un tratto<br>
+Che ti fa cader gi&#249; se sei di sasso.<br>
+<br>
+<u>Despina</u><br>
+Corpo di Satanasso!<br>
+Questo vuol dir saper!<br>
+Tanto di raro<br>
+Noi povere ragazze<br>
+Abbiamo un po' di bene,<br>
+Che bisogna pigliarlo allor ch'ei viene.<br>
+<i>entra Fiordiligi</i><br>
+Ma ecco la sorella.<br>
+Che ceffo!<br>
+<br>
+<u>Fiordiligi</u><br>
+Sciagurate!<br>
+Ecco per colpa vostra<br>
+In che stato mi trovo!<br>
+<br>
+<u>Despina</u><br>
+Cosa &#232; nato,<br>
+Cara madamigella?<br>
+<br>
+<u>Dorabella</u><br>
+Hai qualche mal, sorella?<br>
+<br>
+<u>Fiordiligi</u><br>
+Ho il diavolo che porti<br>
+Me, te, lei, Don Alfonso, i forestieri<br>
+E quanti pazzi ha il mondo.<br>
+<br>
+<u>Dorabella</u><br>
+Hai perduto il giudizio?<br>
+<br>
+<u>Fiordiligi</u><br>
+Peggio, peggio...<br>
+Inorridisci: io amo, e l'amor mio<br>
+Non &#232; sol per Guglielmo.<br>
+<br>
+<u>Despina</u><br>
+Meglio, meglio!<br>
+<br>
+<u>Dorabella</u><br>
+E che forse anche tu se' innamorata<br>
+Del galante biondino?<br>
+<br>
+<u>Fiordiligi</u><br>
+<i>sospirando</i><br>
+Ah, purtroppo per noi.<br>
+<br>
+<u>Despina</u><br>
+Mo' brava!<br>
+<br>
+<u>Dorabella</u><br>
+Tieni<br>
+Settantamila baci:<br>
+Tu il biondino, io il brunetto,<br>
+Eccoci entrambe spose!<br>
+<br>
+<u>Fiordiligi</u><br>
+Cosa dici?<br>
+Non pensi agli infelici<br>
+Che stamane partir?<br>
+Ai loro pianti,<br>
+Alla lor fedelt&#224; tu pi&#249; non pensi?<br>
+Cos&#236; barbari sensi<br>
+Dove, dove apprendesti?<br>
+S&#236; diversa da te come ti festi?<br>
+<br>
+<u>Dorabella</u><br>
+Odimi: sei tu certa<br>
+Che non muoiano in guerra<br>
+I nostri vecchi amanti? E allora entrambe<br>
+Resterem colle man piene di mosche.<br>
+Tra un ben certo e un incerto<br>
+C'&#232; sempre gran divario!<br>
+<br>
+<u>Fiordiligi</u><br>
+E se poi torneranno?<br>
+<br>
+<u>Dorabella</u><br>
+Se torneran, lor danno!<br>
+Noi saremo allor mogli, noi saremo<br>
+Lontane mille miglia.<br>
+<br>
+<u>Fiordiligi</u><br>
+Ma non so come mai<br>
+Si pu&#242; cangiar in un sol giorno un core.<br>
+<br>
+<u>Dorabella</u><br>
+Che domanda ridicola!<br>
+Siam donne!<br>
+E poi, tu com'hai fatto?<br>
+<br>
+<u>Fiordiligi</u><br>
+Io sapr&#242; vincermi.<br>
+<br>
+<u>Despina</u><br>
+Voi non saprete nulla.<br>
+<br>
+<u>Fiordiligi</u><br>
+Far&#242; che tu lo veda.<br>
+<br>
+<u>Dorabella</u><br>
+Credi, sorella, &#232; meglio che tu ceda.<br>
+<br>
+<b>N. 28 - Aria</b><br>
+<br>
+<u>Dorabella</u><br>
+&#200; amore un ladroncello,<br>
+Un serpentello &#232; amor;<br>
+Ei toglie e d&#224; la pace,<br>
+Come gli piace, ai cor.<br>
+<br>
+Per gli occhi al seno appena<br>
+Un varco aprir si fa,<br>
+Che l'anima incatena<br>
+E toglie libert&#224;.<br>
+<br>
+Porta dolcezza e gusto<br>
+Se tu lo lasci far,<br>
+Ma t'empie di disgusto<br>
+Se tenti di pugnar.<br>
+<br>
+Se nel tuo petto ei siede,<br>
+S'egli ti becca qui,<br>
+Fa' tutto quel ch'ei chiede,<br>
+Che anch'io far&#242; cos&#236;<br>
+<br>
+<i>Dorabella e Despina partono</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 11  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi sola; poi Ferrando, Guglielmo e Don Alfonso in altra camera; indi Despina</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Fiordiligi</u><br>
+Come tutto congiura<br>
+A sedurre il mio cor! Ma no... si mora<br>
+E non si ceda... errai quando alla suora<br>
+Io mi scopersi, ed alla serva mia.<br>
+Esse a lui diran tutto, ed ei pi&#249; audace,<br>
+Fia di tutto capace... agli occhi miei<br>
+Mai pi&#249; non comparisca... a tutti i servi<br>
+Minaccer&#242; il congedo.<br>
+<i>Ferrando, Guglielmo e Don Alfonso entrano in un'altra camera che si vede per la porta della prima</i><br>
+Se lo lascian passar... veder nol voglio,<br>
+Quel seduttor.<br>
+<br>
+<u>Guglielmo</u><br>
+<i>agli amici</i><br>
+Bravissima!<br>
+La mia casta Artemisia! La sentite?<br>
+<br>
+<u>Fiordiligi</u><br>
+Ma potria Dorabella,<br>
+Senza saputa mia... Piano... un pensiero<br>
+Per la mente mi passa: in casa mia<br>
+Restar molte uniformi<br>
+Di Guglielmo e di Ferrando... ardir!...<br>
+Despina! Despina!<br>
+<br>
+<u>Despina</u><br>
+<i>entrando</i><br>
+Cosa c'&#232;?<br>
+<br>
+<u>Fiordiligi</u><br>
+Tieni un po' questa chiave, e senza replica,<br>
+Senza replica alcuna,<br>
+Prendi nel guardaroba e qui mi porta<br>
+Due spade, due cappelli e due vestiti<br>
+De' nostri sposi.<br>
+<br>
+<u>Despina</u><br>
+E che volete fare?<br>
+<br>
+<u>Fiordiligi</u><br>
+Vanne, non replicare.<br>
+<br>
+<u>Despina</u><br>
+<i>fra s&#233;</i><br>
+Comanda in abr&#233;g&#233; donna Arroganza!<br>
+<br>
+<i>parte</i><br>
+<br>
+<u>Fiordiligi</u><br>
+Non c'&#232; altro, ho speranza<br>
+Che Dorabella stessa<br>
+Seguir&#224; il bell'esempio.<br>
+Al campo, al campo:<br>
+Altra strada non resta<br>
+Per serbarci innocenti.<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>fra s&#233;</i><br>
+Ho capito abbastanza.<br>
+<i>a Despina, che ritorna</i><br>
+Vanne pur, non temer.<br>
+<br>
+<u>Despina</u><br>
+<i>a Fiordiligi</i><br>
+Eccomi.<br>
+<br>
+<u>Fiordiligi</u><br>
+Vanne.<br>
+Sei cavalli di posta<br>
+Voli un servo a ordinar... di' a Dorabella<br>
+Che parlar le vorrei...<br>
+<br>
+<u>Despina</u><br>
+Sar&#224; servita.<br>
+<i>fra s&#233;</i><br>
+Questa donna mi par di senno uscita.<br>
+<br>
+<i>parte</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 12  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi, poi Ferrando; Guglielmo e Don Alfonso nell'altra camera.</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Fiordiligi</u><br>
+L'abito di Ferrando<br>
+Sar&#224; buono per me; pu&#242; Dorabella<br>
+Prender quel di Guglielmo. In questi arnesi<br>
+Raggiungerem gli sposi nostri, al loro<br>
+Fianco pugnar potremo<br>
+E morir se fa d'uopo. Ite in malora,<br>
+<i>si cava quello che tiene in testa</i><br>
+Ornamenti fatali!...<br>
+Io vi detesto.<br>
+<br>
+<u>Guglielmo</u><br>
+<i>agli amici</i><br>
+Si pu&#242; dar un amor simile a questo?<br>
+<br>
+<u>Fiordiligi</u><br>
+Di tornar non sperate alla mia fronte<br>
+Pria ch'io qui torni col mio ben; in vostro<br>
+Loco porr&#242; questo cappello... oh, come<br>
+Ei mi trasforma le sembianze e il viso!<br>
+Come appena io medesma or mi ravviso!<br>
+<br>
+<b>N. 29 - Duetto</b><br>
+<br>
+<u>Fiordiligi</u><br>
+Fra gli amplessi in pochi istanti<br>
+Giunger&#242; del fido sposo,<br>
+Sconosciuta a lui davanti<br>
+In quest'abito verr&#242;.<br>
+Oh, che gioia il suo bel core<br>
+Prover&#224; nel ravvisarmi!<br>
+<br>
+<u>Ferrando</u><br>
+<i>a Fiordiligi, entrando</i><br>
+Ed intanto di dolore<br>
+Meschinello io mi morr&#242;.<br>
+<br>
+<u>Fiordiligi</u><br>
+Cosa veggio! Son tradita.<br>
+Deh, partite!<br>
+<br>
+<u>Ferrando</u><br>
+Ah no, mia vita!<br>
+<i>prende la spada dal tavolino, la sfodera, ecc.</i><br>
+Con quel ferro di tua mano<br>
+Questo cor tu ferirai,<br>
+E se forza oddio non hai<br>
+Io la man ti regger&#242;.<br>
+<i>s'inginocchia</i><br>
+<br>
+<u>Fiordiligi</u><br>
+Taci, ahim&#232;! Son abbastanza<br>
+Tormentata ed infelice!<br>
+<br>
+<u>Fiordiligi e Ferrando</u><br>
+Ah, che omai la mia/sua costanza<br>
+A quei sguardi, a quel che dice,<br>
+Incomincia a vacillar!<br>
+<br>
+<u>Fiordiligi</u><br>
+Sorgi, sorgi...<br>
+<br>
+<u>Ferrando</u><br>
+Invan lo credi.<br>
+<br>
+<u>Fiordiligi</u><br>
+Per piet&#224;, da me che chiedi?<br>
+<br>
+<u>Ferrando</u><br>
+Il tuo cor, o la mia morte.<br>
+<br>
+<u>Fiordiligi</u><br>
+Ah, non son, non son pi&#249; forte...<br>
+<br>
+<u>Ferrando</u><br>
+Cedi, cara!<br>
+<i>le prende la mano e gliela bacia</i><br>
+<br>
+<u>Fiordiligi</u><br>
+Dei, consiglio!<br>
+<br>
+<u>Ferrando</u><br>
+Volgi a me pietoso il ciglio:<br>
+In me sol trovar tu puoi<br>
+Sposo, amante, e pi&#249; se vuoi.<br>
+<i>tenerissimamente</i><br>
+Idol mio, pi&#249; non tardar.<br>
+<br>
+<u>Fiordiligi</u><br>
+<i>tremando</i><br>
+Giusto ciel!... Crudel... hai vinto,<br>
+Fa' di me quel che ti par.<br>
+<br>
+<i>Don Alfonso trattiene Guglielmo che vorrebbe entrare</i><br>
+<br>
+<u>Ferrando e Fiordiligi</u><br>
+Abbracciamci, o caro bene,<br>
+E un conforto a tante pene<br>
+Sia languir di dolce affetto,<br>
+Di diletto sospirar!<br>
+<br>
+<i>partono</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 13  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Guglielmo e Don Alfonso; poi Ferrando</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Guglielmo</u><br>
+Oh poveretto me! cosa ho veduto,<br>
+Cosa ho sentito mai!<br>
+<br>
+<u>Don Alfonso</u><br>
+Per carit&#224;, silenzio!<br>
+<br>
+<u>Guglielmo</u><br>
+Mi pelerei la barba,<br>
+Mi graffierei la pelle,<br>
+E darei colle corna entro le stelle!<br>
+Fu quella Fiordiligi! la Penelope,<br>
+L'Artemisia del secolo! Briccona!<br>
+Assassina... furfante... ladra... cagna...<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>lieto, fra s&#233;</i><br>
+Lasciamolo sfogar.<br>
+<br>
+<u>Ferrando</u><br>
+<i>entrando</i><br>
+Ebben!<br>
+<br>
+<u>Guglielmo</u><br>
+Dov'&#232;?<br>
+<br>
+<u>Ferrando</u><br>
+Chi? La tua Fiordiligi?<br>
+<br>
+<u>Guglielmo</u><br>
+La mia Fior... fior di diavolo, che strozzi<br>
+Lei prima e dopo me!<br>
+<br>
+<u>Ferrando</u><br>
+<i>ironicamente</i><br>
+Tu vedi bene:<br>
+V'han delle differenze in ogni cosa...<br>
+Un poco di pi&#249; merto...<br>
+<br>
+<u>Guglielmo</u><br>
+Ah, cessa amico,<br>
+Cessa di tormentarmi<br>
+Ed una via piuttosto<br>
+Studiam di castigarle<br>
+Sonoramente.<br>
+<br>
+<u>Don Alfonso</u><br>
+Io so qual &#232;: sposarle.<br>
+<br>
+<u>Guglielmo</u><br>
+Vorrei sposar piuttosto<br>
+La barca di Caronte!<br>
+<br>
+<u>Ferrando</u><br>
+La grotta di Vulcano.<br>
+<br>
+<u>Guglielmo</u><br>
+La porta dell'inferno.<br>
+<br>
+<u>Don Alfonso</u><br>
+Dunque, restate celibi in eterno.<br>
+<br>
+<u>Ferrando</u><br>
+Mancheran forse donne<br>
+Ad uomin come noi?<br>
+<br>
+<u>Don Alfonso</u><br>
+Non c'&#232; abbondanza d'altro.<br>
+Ma l'altre che faran,<br>
+Se ci&#242; fer queste?<br>
+In fondo, voi le amate<br>
+Queste vostre cornacchie spennacchiate.<br>
+<br>
+<u>Guglielmo</u><br>
+Ah pur troppo!<br>
+<br>
+<u>Ferrando</u><br>
+Pur troppo!<br>
+<br>
+<u>Don Alfonso</u><br>
+Ebben pigliatele<br>
+Com'elle son. Natura non potea<br>
+Fare l'eccezione, il privilegio<br>
+Di creare due donne d'altra pasta<br>
+Per i vostri bei musi; in ogni cosa<br>
+Ci vuol filosofia. Venite meco;<br>
+Di combinar la cosa<br>
+Studierem la maniera.<br>
+Vo' che ancor questa sera<br>
+Doppie nozze si facciano. Frattanto<br>
+Un'ottava ascoltate:<br>
+Felicissimi voi, se la imparate.<br>
+<br>
+<b>N. 30 - Andante</b><br>
+<br>
+<u>Don Alfonso</u><br>
+Tutti accusan le donne, ed io le scuso<br>
+Se mille volte al d&#236; cangiano amore;<br>
+Altri un vizio lo chiama ed altri un uso,<br>
+Ed a me par necessit&#224; del core.<br>
+L'amante che si trova alfin deluso<br>
+Non condanni l'altrui,<br>
+Ma il proprio errore;<br>
+Gi&#224; che giovani, vecchie, e belle e brutte,<br>
+Ripetetel con me: &#171;Cos&#236; fan tutte!&#187;<br>
+<br>
+<u>Ferrando, Guglielmo e Don Alfonso</u><br>
+Cos&#236; fan tutte!   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 14  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Ferrando, Guglielmo, Don Alfonso e Despina</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>Recitativo</b><br>
+<br>
+<u>Despina</u><br>
+<i>entrando</i><br>
+Vittoria, padroncini!<br>
+A sposarvi disposte<br>
+Son le care madame; a nome vostro<br>
+Loro io promisi che in tre giorni circa<br>
+Partiranno con voi. L'ordin mi diero<br>
+Di trovar un notaio<br>
+Che stipuli il contratto; alla lor camera<br>
+Attendendo vi stanno.<br>
+Siete cos&#236; contenti?<br>
+<br>
+<u>Ferrando, Guglielmo e Don Alfonso</u><br>
+Contentissimi.<br>
+<br>
+<u>Despina</u><br>
+Non &#232; mai senza effetto<br>
+Quand'entra la Despina in un progetto.<br>
+<br>
+<i>partono</i>   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 15  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Sala ricchissima illuminata. Orchestra in fondo. Tavola per quattro persone con doppieri d'argento ecc.<br>
+Despina, servitori, servette e suonatori; poi Don Alfonso.</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><b>N. 31 - Finale</b><br>
+<br>
+<u>Despina</u><br>
+Fate presto, o cari amici,<br>
+Alle faci il fuoco date<br>
+E la mensa preparate<br>
+Con ricchezza e nobilt&#224;.<br>
+<br>
+Delle nostre padroncine<br>
+Gli imenei son gi&#224; disposti.<br>
+<i>ai suonatori</i><br>
+E voi gite ai vostri posti,<br>
+Finch&#233; i sposi vengon qua.<br>
+<br>
+<u>Coro di Servi e Suonatori</u><br>
+Facciam presto, o cari amici,<br>
+Alle faci il fuoco diamo<br>
+E la mensa prepariamo<br>
+Con ricchezza e nobilt&#224;.<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>entrando</i><br>
+Bravi, bravi! Ottimamente!<br>
+Che abbondanza! che eleganza!<br>
+Una mancia conveniente<br>
+L'un e l'altro a voi dar&#224;.<br>
+<i>mentre Don Alfonso canta, i suonatori accordano</i><br>
+Le due coppie omai si avanzano,<br>
+Fate plauso al loro arrivo,<br>
+Lieto canto e suon giulivo<br>
+Empia il ciel d'ilarit&#224;.<br>
+<br>
+<u>Despina e Don Alfonso</u><br>
+<i>sottovoce, partendo per diverse porte</i><br>
+No, pi&#249; bella commediola<br>
+Non s'&#232; vista, o si vedr&#224;!   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 16  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi, Dorabella, Ferrando, Guglielmo, servi e suonatori.</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><u>Coro</u><br>
+Benedetti i doppi coniugi<br>
+E le amabili sposine!<br>
+Splenda lor il ciel benefico<br>
+Ed a guisa di galline<br>
+Sien di figli ognor prolifiche,<br>
+Che le agguaglino in belt&#224;.<br>
+<br>
+<u>Fiordiligi, Dorabella, Ferrando e Guglielmo</u><br>
+Come par che qui prometta<br>
+Tutto gioia e tutto amore!<br>
+Della cara Despinetta<br>
+Certo il merito sar&#224;.<br>
+<br>
+Raddoppiate il lieto suono,<br>
+Replicate il dolce canto,<br>
+E noi qui seggiamo intanto<br>
+In maggior giovialit&#224;.<br>
+<br>
+<i>Gli sposi si mettono alla tavola</i><br>
+<br>
+<u>Coro</u><br>
+Benedetti i doppi coniugi<br>
+E le amabili sposine!<br>
+Splenda lor il ciel benefico<br>
+Ed a guisa di galline<br>
+Sien di figli ognor prolifiche,<br>
+Che le agguaglino in belt&#224;.<br>
+<br>
+<i>il coro parte: restano quattro servitori per servire gli sposi</i><br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Tutto, tutto, o vita mia,<br>
+Al mio fuoco or ben risponde.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Pel mio sangue l'allegria<br>
+Cresce, cresce e si diffonde.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Sei pur bella!<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Sei pur vago!<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Che bei rai!<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Che bella bocca!<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Tocca e bevi!<br>
+<i>toccano i bicchieri</i><br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Bevi e tocca!<br>
+<br>
+<u>Fiordiligi, Dorabella e Ferrando</u><br>
+E nel tuo, nel mio bicchiero<br>
+Si sommerga ogni pensiero.<br>
+E non resti pi&#249; memoria<br>
+Del passato ai nostri cor.<br>
+<i>le donne bevono</i><br>
+<br>
+<u>Guglielmo</u><br>
+<i>fra s&#233;</i><br>
+Ah, bevessero del tossico,<br>
+Queste volpi senza onor!   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 17  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi, Dorabella, Ferrando, Guglielmo e Don Alfonso; poi Despina in veste di notaio.</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><u>Don Alfonso</u><br>
+<i>entrando</i><br>
+Miei signori, tutto &#232; fatto.<br>
+Col contratto nuziale<br>
+Il notaio &#232; sulle scale<br>
+E ipso facto qui verr&#224;.<br>
+<br>
+<u>Fiordiligi, Dorabella, Ferrando e Guglielmo</u><br>
+Bravo, bravo! Passi subito.<br>
+<br>
+<u>Don Alfonso</u><br>
+Vo a chiamarlo: eccolo qua.<br>
+<br>
+<u>Despina</u><br>
+<i>entrando, con voce nasale</i><br>
+Augurandovi ogni bene<br>
+Il notaio Beccavivi<br>
+Coll'usata a voi sen viene<br>
+Notarile dignit&#224;.<br>
+<br>
+<br>
+E il contratto stipulato<br>
+Colle regole ordinarie<br>
+Nelle forme giudiziarie,<br>
+Pria tossendo, poi sedendo,<br>
+Clara voce legger&#224;.<br>
+<br>
+<u>Fiordiligi, Dorabella, Ferrando e Guglielmo</u><br>
+Bravo, bravo in verit&#224;!<br>
+<br>
+<u>Despina</u><br>
+Per contratto da<br>
+Me fatto,<br>
+Si congiunge in matrimonio<br>
+Fiordiligi con Sempronio,<br>
+E con Tizio Dorabella<br>
+Sua legittima sorella,<br>
+Quelle, dame ferraresi,<br>
+Questi, nobili albanesi.<br>
+E, per dote e contradote...<br>
+<br>
+<u>Fiordiligi, Dorabella, Ferrando e Guglielmo</u><br>
+Cose note, cose note,<br>
+Vi crediamo,<br>
+Ci fidiamo:<br>
+Soscriviam, date pur qua.<br>
+<br>
+<u>Despina e Don Alfonso</u><br>
+Bravi, bravi in verit&#224;!<br>
+<i>la carta resta in mano di Don Alfonso. Si sente un gran suono di tamburo e canto lontano</i><br>
+<br>
+<u>Coro</u><br>
+<i>di dentro</i><br>
+Bella vita militar!<br>
+Ogni d&#236; si cangia loco,<br>
+Oggi molto e doman poco,<br>
+Ora in terra ed or sul mar.<br>
+<br>
+<u>Fiordiligi, Dorabella, Despina, Ferrando e Guglielmo</u><br>
+Che rumor! che canto &#232; questo!<br>
+<br>
+<u>Don Alfonso</u><br>
+State cheti; io vo a guardar.<br>
+<i>va alla finestra</i><br>
+Misericordia!<br>
+Numi del cielo!<br>
+Che caso orribile!<br>
+Io tremo, io gelo!<br>
+Gli sposi vostri...<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Lo sposo mio...<br>
+<br>
+<u>Don Alfonso</u><br>
+In questo istante<br>
+Tornaro, oddio!<br>
+Ed alla riva<br>
+Sbarcano gi&#224;!<br>
+<br>
+<u>Fiordiligi, Dorabella, Ferrando e Guglielmo</u><br>
+Cosa mai sento!<br>
+Barbare stelle!<br>
+In tal momento<br>
+Che si far&#224;?<br>
+<br>
+<i>I servi portano via la tavola, e i suonatori partono in fretta</i><br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+<i>agli amanti</i><br>
+Presto partite!<br>
+<br>
+<u>Ferrando, Guglielmo, Despina e Don Alfonso</u><br>
+Ma se ci/li veggono?<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Presto fuggite!<br>
+<br>
+<u>Ferrando, Guglielmo, Despina e Don Alfonso</u><br>
+Ma se ci/li incontrano?<br>
+<i>Don Alfonso conduce Despina in una camera</i><br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+L&#224;, l&#224;, celatevi,<br>
+Per carit&#224;!<br>
+<i>conducono gli amanti in un'altra camera. Essi ne escono non veduti e partono</i><br>
+Numi, soccorso!<br>
+<br>
+<u>Don Alfonso</u><br>
+Rasserenatevi...<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Numi, consiglio!<br>
+<br>
+<u>Don Alfonso</u><br>
+Ritranquillatevi...<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+<i>quasi frenetiche</i><br>
+Chi dal periglio<br>
+Ci salver&#224;?<br>
+<br>
+<u>Don Alfonso</u><br>
+In me fidatevi,<br>
+Ben tutto andr&#224;.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Mille barbari pensieri<br>
+Tormentando il cor mi vanno.<br>
+Se discoprono l'inganno,<br>
+Ah di noi che mai sar&#224;?   </td></tr><tr>   <td colspan=2 align=center><h3>Scene 18  </h3>  </td></tr><tr>   <td colspan=2 valign=top>   <strong>Fiordiligi e Dorabella; Ferrando e Guglielmo con mantelli e cappelli militari; Despina in camera; Don Alfonso.</strong>   </td></tr><tr>   <td colspan=2 valign=top>   <br>   </td></tr><tr>   <td colspan=2 valign=top><u>Ferrando e Guglielmo</u><br>
+Sani e salvi, agli amplessi amorosi<br>
+Delle nostre fidissime amanti<br>
+Ritorniamo, di gioia esultanti,<br>
+Per dar premio alla lor fedelt&#224;.<br>
+<br>
+<u>Don Alfonso</u><br>
+Giusti numi, Guglielmo! Ferrando!<br>
+Oh, che giubilo, qui, come, e quando?<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Richiamati da regio contrordine,<br>
+Pieno il cor di contento e di giolito,<br>
+Ritorniamo alle spose adorabili,<br>
+Ritorniamo alla vostra amist&#224;.<br>
+<br>
+<u>Guglielmo</u><br>
+<i>a Fiordiligi</i><br>
+Ma cos'&#232; quel pallor, quel silenzio?<br>
+<br>
+<u>Ferrando</u><br>
+<i>a Dorabella</i><br>
+L'idol mio perch&#233; mesto si sta?<br>
+<br>
+<u>Don Alfonso</u><br>
+Dal diletto confuse ed attonite<br>
+Mute mute si restano l&#224;.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+<i>fra s&#233;</i><br>
+Ah, che al labbro le voci mi mancano,<br>
+Se non moro un prodigio sar&#224;.<br>
+<br>
+<i>i servi portano un baule</i><br>
+<br>
+<u>Guglielmo</u><br>
+Permettete che sia posto<br>
+Quel baul in quella stanza.<br>
+<i>esce dalla porta per la quale &#232; uscita Despina, e rientra immediatamente</i><br>
+Dei, che veggio!<br>
+Un uom nascosto?<br>
+Un notaio? Qui che fa?<br>
+<br>
+<u>Despina</u><br>
+<i>rientrando, ma senza cappello</i><br>
+No, signor, non &#232; un notaio;<br>
+&#200; Despina mascherata<br>
+Che dal ballo or &#232; tornata<br>
+E a spogliarsi or venne qua.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>fra s&#233;</i><br>
+Una furba uguale a questa<br>
+Dove mai si trover&#224;?<br>
+<br>
+<u>Despina</u><br>
+Una furba che m'agguagli<br>
+Dove mai si trover&#224;?<br>
+<br>
+<i>Don Alfonso lascia cadere accortamente il contratto sottoscritto dalle donne</i><br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+La Despina? La Despina?<br>
+Non capisco come va.<br>
+<br>
+<u>Don Alfonso</u><br>
+<i>sottovoce agli amanti</i><br>
+Gi&#224; cader lasciai le carte,<br>
+Raccoglietele con arte.<br>
+<br>
+<u>Ferrando</u><br>
+<i>raccogliendo il contratto</i><br>
+Ma che carte sono queste?<br>
+<br>
+<u>Guglielmo</u><br>
+Un contratto nuziale?<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>alle ragazze</i><br>
+Giusto ciel! Voi qui scriveste;<br>
+Contradirci omai non vale:<br>
+Tradimento, tradimento!<br>
+Ah si faccia il scoprimento<br>
+E a torrenti, a fiumi, a mari<br>
+Indi il sangue scorrer&#224;!<br>
+<i>vanno per entrare nell'altra camera; le donne li arrestano</i><br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Ah, signor, son rea di morte<br>
+E la morte io sol vi chiedo.<br>
+Il mio fallo tardi vedo:<br>
+Con quel ferro un sen ferite<br>
+Che non merita piet&#224;!<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Cosa fu?<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+<i>additando Don Alfonso e Despina</i><br>
+Per noi favelli<br>
+Il crudel, la seduttrice!<br>
+<br>
+<u>Don Alfonso</u><br>
+Troppo vero &#232; quel che dice,<br>
+E la prova &#232; chiusa l&#236;.<br>
+<i>Accenna la camera dov'erano entrati prima gli amanti</i><br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+<i>fra s&#233;</i><br>
+Dal timor io gelo, io palpito;<br>
+Perch&#233; mai li discopr&#236;!<br>
+<br>
+<i>Ferrando e Guglielmo entrano un momento in camera, poi sortono senza cappello, senza mantelli e senza mustacchi, ma coll'abito finto ecc. e burlano in modo ridicolo le amanti e Despina</i><br>
+<br>
+<u>Ferrando</u><br>
+<i>a Fiordiligi</i><br>
+A voi s'inchina,<br>
+Bella damina,<br>
+Il cavaliere dell'Albania!<br>
+<br>
+<u>Guglielmo</u><br>
+<i>a Dorabella</i><br>
+Il ritrattino<br>
+Pel coricino<br>
+Ecco io le rendo,<br>
+Signora mia.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+<i>a Despina</i><br>
+Ed al magnetico Signor dottore<br>
+Rendo l'onore<br>
+Che merit&#242;!<br>
+<br>
+<u>Fiordiligi, Dorabella e Despina</u><br>
+Stelle, che veggo!<br>
+<br>
+<u>Ferrando, Guglielmo e Don Alfonso</u><br>
+Son stupefatte!<br>
+<br>
+<u>Fiordiligi, Dorabella e Despina</u><br>
+Al duol non reggo!<br>
+<br>
+<u>Ferrando, Guglielmo e Don Alfonso</u><br>
+Son mezze matte.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+<i>accennando Don Alfonso</i><br>
+Ecco l&#224; il barbaro<br>
+Che c'ingann&#242;.<br>
+<br>
+<u>Don Alfonso</u><br>
+V'ingannai, ma fu l'inganno<br>
+Disinganno ai vostri amanti,<br>
+Che pi&#249; saggi omai saranno,<br>
+Che faran quel ch'io vorr&#242;.<br>
+<i>li unisce e li fa abbracciare</i><br>
+Qua le destre, siete sposi.<br>
+Abbracciatevi e tacete.<br>
+Tutti quattro ora ridete,<br>
+Ch'io gi&#224; risi e rider&#242;.<br>
+<br>
+<u>Fiordiligi e Dorabella</u><br>
+Idol mio, se questo &#232; vero,<br>
+Colla fede e coll'amore<br>
+Compensar sapr&#242; il tuo core,<br>
+Adorarti ognor sapr&#242;.<br>
+<br>
+<u>Ferrando e Guglielmo</u><br>
+Te lo credo, gioia bella,<br>
+Ma la prova io far non vo'.<br>
+<br>
+<u>Despina</u><br>
+Io non so se veglio o sogno,<br>
+Mi confondo, mi vergogno.<br>
+Manco mal, se a me l'han fatta,<br>
+Che a molt'altri anch'io la fo.<br>
+<br>
+<u>Tutti</u><br>
+Fortunato l'uom che prende<br>
+Ogni cosa pel buon verso,<br>
+E tra i casi e le vicende<br>
+Da ragion guidar si fa.<br>
+<br>
+Quel che suole altrui far piangere<br>
+Fia per lui cagion di riso,<br>
+E del mondo in mezzo ai turbini<br>
+Bella calma prover&#224;.   </td></tr></table></td></tr>
+	</table>
+</body>
+</html>

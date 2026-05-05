@@ -1,0 +1,44 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.uv/
+
+# Runtime
+results/
+logs/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Archive (preserved on disk; not tracked)
+archive/
+
+# Paper build artefacts
+paper/paper.aux
+paper/paper.bbl
+paper/paper.blg
+paper/paper.log
+paper/paper.out
+paper/paper.toc

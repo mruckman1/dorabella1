@@ -1,0 +1,37 @@
+shuffle_idx,best_q,net_signal,n_indict,indict_words
+actual_cipher,-9.11582170314886,0.15,10,esse esse sete eres esse este esse rese esse essere
+0,-9.261049118051133,0.3,10,essa rese esse esta esse eres esse rese esse alle
+1,-9.199601656904646,0.14285714285714285,10,esse esse serse ente esse rese eres eres esse tese
+2,-9.346634743916177,0.26666666666666666,7,repe aere eres pres tree atte sera
+3,-9.353406415976806,0.47368421052631576,10,tant tenete tene sene esse anno tree ntese rende ette
+4,-9.17776307113358,0.44,11,atte tant essa esta esta tesa ente tese asse seno nate
+5,-9.475436358721012,0.43,11,esse esse eres test esse sete esse siedi sete tres siii
+6,-9.351059096735593,0.020000000000000004,6,ente este sete esse diss esse
+7,-9.347323212912677,0.42105263157894735,8,essi costo este sente esta senta estent essi
+8,-9.465814053201429,0.32999999999999996,7,rare esta asta ette erti siate tese
+9,-9.356750590049732,0.39999999999999997,8,rise nere esse esse este tante ante sara
+10,-9.065128169756022,0.2,7,ente esta ester eres sete atte ente
+11,-9.288389324430172,0.3684210526315789,9,sene siii essa esse asse rese sene sent ssis
+12,-9.213067351102362,0.3,10,tese rese rese este seren essere ente ente essa esse
+13,-9.527938770454812,0.2,6,altr siete estra asse atra asse
+14,-9.173097848488661,0.18000000000000002,11,sene esso seder esse ssis eres sente esse esse esse esse
+15,-9.388853396189507,0.3,6,seri enti ieri tanti erri sssi
+16,-9.54311535691569,0.38,8,resse sera esser arse este arse rese atre
+17,-8.992111382183573,0.4600000000000001,12,erta este stesi ssis este sera esta tese rare terre sera esse
+18,-9.308355597200709,0.27619047619047615,12,essi tres esse este rese esse eres esti esse tree esse test
+19,-9.15178715131743,0.4095238095238095,9,esse test rase altr asse sare este esse nell
+20,-9.185245229617099,0.27999999999999997,9,atte esse eres esse sera ente states aere atre
+21,-9.250428166066099,0.48,10,tese ette esse este sene tese sete esse ente sene
+22,-9.270044532612804,0.08999999999999998,9,ette disse esse esse sssi esse esse esse esse
+23,-9.358406411007644,0.45,9,atte real alta area atra state esse tela elle
+24,-9.512924439513261,0.10999999999999999,9,rese esse tesa tale tela rese esse sera esse
+25,-9.417185118377411,0.38,11,letta tetto ante esse este lete entra test aste lete essa
+26,-9.388498355178431,0.2526315789473684,8,essi esse rete ente esser asse ente asse
+27,-9.176512708120262,0.1,9,esse esse esse esse essere sene esse esse esse
+28,-9.340155827940055,0.3578947368421052,8,atta esser atte tree seta atra tutta altre
+29,-9.134156794268522,0.5052631578947369,10,atte state nate trar ette rade andi start atra area
+
+statistic,quadgram,net_signal
+shuffle_mean,-9.300674674944776,0.3101395154553049
+shuffle_std,0.13464055313569048,0.12995037137643886
+cipher_z,1.3729368120585594,-1.2323128726690162
